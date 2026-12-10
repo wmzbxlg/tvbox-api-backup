@@ -44,7 +44,8 @@
   },
 
   "apiDomains": [
-    { "tag": "备份线路", "base": "https://此处需站长更改自定义域名.com/tvbox/" }
+    { "tag": "备份线路1", "base": "https://914543154.de5.net/tvbox/" },
+    { "tag": "备份线路2", "base": "https://61a785ac.tvbox-api-backup-6xe.pages.dev/tvbox/" }
   ],
 
   "liveDomains": [

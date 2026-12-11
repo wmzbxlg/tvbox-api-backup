@@ -3,1064 +3,150 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://txmov2.a.kwimgs.com/upic/2024/10/01/11/BMjAyNDEwMDExMTMzMTNfMTMxMzUzMDY4Nl8xNDQ5MTA0MTcyNjZfMl8z_b_B0f1af7f01a77bc4cffd50e341edc7a4f.mp4
-#EXTINF:-1 tvg-logo="https://p26.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_42870dd3a611623081dbbaadc1243b5b.jpeg?from=3067671334" group-title="抖音直播",7y8 - 7y8正在直播
-http://pull-cold-f5.douyincdn.com/thirdgame/stream-120589722616333161/index.m3u8?expire=1797538616&sign=d64f51b06f8f32779f771a27c2958d71&volcSecret=d64f51b06f8f32779f771a27c2958d71&volcTime=1797538616&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-vH1Cxt
-#EXTINF:-1 tvg-logo="https://p3.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_3caa9e2df066e6a1fb4b522a972e35b4.jpeg?from=3067671334" group-title="抖音直播",路瑶 - lucky 小路~
-http://pull-hls-l26.douyincdn.com/third/stream-120589068373590502_uhd5.m3u8?expire=6b244338&sign=6813d2684f14b8ca889c3e02fad0fd17&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-vNAHTS
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-i-0813_ogevCseGII4U2niDAVPeF0QKoI8AcIfALAAPQA.jpeg?from=3067671334" group-title="抖音直播",山橘月 - 全球地震预警/地震速报 7*24实时监控直播
-http://pull-hls-c6.douyincdn.com/third/stream-697041993244083067/index.m3u8?k=1395e5e9c0d0cb0a&t=1797538616&exp_hrchy=w1&arch_hrchy=c2&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-OlXPFE
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/douyin-user-image-file_f9014d374f380b4616e5cde270cffc98.jpeg?from=3067671334" group-title="抖音直播",海斗阿伟（全能亡） - 海克斯大乱斗全能王!黑科技玩法不重样!
-http://pull-hls-q13.douyincdn.com/thirdgame/stream-408819525188322110_hiquhd5.m3u8?expire=1797538616&sign=300c372d2ec82fa7495ebecdd46e0384&arch_hrchy=h1&exp_hrchy=h2&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-iVI5jA
-#EXTINF:-1 tvg-logo="https://p26.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_7d47e865ae81445041ea6e34b95c567c.jpeg?from=3067671334" group-title="抖音直播",左键（三角洲行动） - 40w进AZ3超临界跑刀，挑战出最新大红
-http://pull-hls-q13.douyincdn.com/thirdgame/stream-120590132113310526_hiquhd5.m3u8?expire=1797538616&sign=5d8edcd9a609e268ce8b2e17d5f95223&major_anchor_level=common&arch_hrchy=h1&exp_hrchy=h1&t_id=037-2026121104165527BE883A272D81389F7A-7iPfDL
-#EXTINF:-1 tvg-logo="https://p26.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-i-0813_o0qADoYQDCHEKAF9wARIcsNAAWA3gCfBVLoDEe.jpeg?from=3067671334" group-title="抖音直播",Dota2奶龙 - 梦幻联赛淘汰赛！XG主场直播间，和我一起唱跳rap！
-http://pull-hls-t26.douyincdn.com/thirdgame/stream-697048677749097275_uiquhd5.m3u8?expire=6b244338&sign=b69f16c331e105670b1d812ff083f2a6&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-UJE4v1
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_872209603475822ae33191cb3a71763c.jpeg?from=3067671334" group-title="抖音直播",仲基（三角洲） - 三角洲撞车！点亮收藏室！撞大红！收集者 权杖鱼3x3任务鱼仗炫彩AW
-http://pull-hls-t13.douyincdn.com/thirdgame/stream-697020110114652987_hiquhd5.m3u8?expire=1797538616&sign=c1a33f5db3b267729bd16f434a3b3268&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-Z2nUkW
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-i-0813c000-ce_oM2AHTPNAHAQ3AwsOf4LIcfVIJweWAer5AG9Dh.jpeg?from=3067671334" group-title="抖音直播",我不是瘸神 - 跑酷瘸子
-http://pull-hls-d11.douyincdn.com/thirdgame/stream-697050533436851078.m3u8?expire=1797538616&sign=bc89cc86eb1dd3d5cc67949331e63651&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-zNCEgV
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_2813153ff4816da27a0aa6b522aba2e3.jpeg?from=3067671334" group-title="抖音直播",Zyy(三角洲行动） - 王归来
-http://pull-hls-t26.douyincdn.com/thirdgame/stream-120590034000675643_hiquhd5.m3u8?expire=6b244338&sign=d10b6d031debefc8bc1a919e5fa83244&arch_hrchy=h1&exp_hrchy=h2&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-HDdBE6
-#EXTINF:-1 tvg-logo="https://p26.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_d819d32d8ca92a5b9503a628ecb07bf6.jpeg?from=3067671334" group-title="抖音直播",英雄. - 上麦看特效，主播满足你
-http://pull-hls-l11.douyincdn.com/stage/stream-120589477265539217.m3u8?expire=1797538616&sign=f75dc964672a193de54e4991f06bc4ba&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-aWp5sG
-#EXTINF:-1 tvg-logo="https://p3.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_4cdd6b3779a7968430616341877e5c56.jpeg?from=3067671334" group-title="抖音直播",与时光同眠（月月） - 峡谷渡劫！那是一劫又一劫～
-http://pull-hls-l11.douyincdn.com/game/stream-408819927572546335.m3u8?expire=1797538616&sign=815a01baf277a2a05d8ecd4212f1c50c&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-oqkevM
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_2107b22050ab28f404e1e110b864f7b4.jpeg?from=3067671334" group-title="抖音直播",扶摇³³³ - 养分
-http://pull-hls-q13.douyincdn.com/stage/stream-408820007231292220.m3u8?expire=1797538616&sign=643d103fe0310d4c0a623400645f1c21&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-zytrDh
-#EXTINF:-1 tvg-logo="https://p3.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-i-0813_oQFQSIu8PDoAAAiziixEwhdHIPAaBjNXaGDlA.jpeg?from=3067671334" group-title="抖音直播",鱼乐 - 一个人，余生请多指教
-http://pull-hs-f5.flive.douyincdn.com/third/stream-408819779931996843/index.m3u8?expire=1797538616&sign=d6174efdc049fb75f9012e96ae5230d3&volcSecret=d6174efdc049fb75f9012e96ae5230d3&volcTime=1797538616&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-9rdKDP
-#EXTINF:-1 tvg-logo="https://p26.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_bc84bf9fa0c2d0ffd4dd31b41fb73bde.jpeg?from=3067671334" group-title="抖音直播",我是张可以 - 离异带两娃
-http://pull-hls-l6.douyincdn.com/stage/stream-697049984490274847/index.m3u8?k=6e3eadefd5fa18a7&t=1797538616&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-2026121104165527BE883A272D81389F7A-9ZAR90
-#EXTINF:-1 tvg-logo="https://p3.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_ae75485d0af37f9712adedd550c47112.jpeg?from=3067671334" group-title="抖音直播",柠檬然🍋 - 华创抽象之人
-http://pull-hls-l13.douyincdn.com/third/stream-408819421305897747_uhd5.m3u8?expire=1797538616&sign=4bf8caa878d82246082b3afa3908283b&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-BPBNGn
-#EXTINF:-1 tvg-logo="https://p26.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_1d87a4c924e4eaee3f4490dbdbbd9f92.jpeg?from=3067671334" group-title="抖音直播",臭皮酱 - 很高兴认识你
-http://pull-hls-l11.douyincdn.com/stage/stream-408819552030294161.m3u8?expire=1797538616&sign=b032d1b2009f8097f35983891e7238b7&arch_hrchy=w1&major_anchor_level=common&exp_hrchy=w1&t_id=037-2026121104165527BE883A272D81389F7A-fBnY7c
-#EXTINF:-1 tvg-logo="https://p3.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_41d31ce0a060ca2582d69d04d495541a.jpeg?from=3067671334" group-title="抖音直播",琳娜Lena - 168 混血
-http://pull-hls-l26.douyincdn.com/stage/stream-697050134810460299.m3u8?expire=6b244338&sign=b63322be1e5c8d5a6059b5218948cd6f&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-SgdNcP
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_a04b1b99c17a4b8988eb9219660f2796.jpeg?from=3067671334" group-title="抖音直播",王越(全能选手） - 中国区冠军陈伯世界全民冠军
-http://pull-hls-t26.douyincdn.com/thirdgame/stream-408819489422705467.m3u8?expire=6b244338&sign=5b7be6f1757b1029574572bb0fa92d16&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-f34f3x
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-i-0813c001_ooYIZ5qsADW5CCZPImFHgzQE9AhMAfJfAACqA6.jpeg?from=3067671334" group-title="抖音直播",周某人（金铲铲之战） - 极品破碎青年音邀请你一起玩金铲铲之战
-http://pull-hls-f1.douyincdn.com/thirdgame/stream-408819858113823498_uiquhd5/playlist.m3u8?keeptime=00093a80&wsSecret=e158ccafa1759365e7a24c8490c612b6&wsTime=6b1b08b8&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-nItne2
-#EXTINF:-1 tvg-logo="https://p3.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_2eb8c8329a6b32a9348e68176cc5df16.jpeg?from=3067671334" group-title="抖音直播",星软（华创小胖） - 一个神人
-http://pull-q3.douyincdn.com/thirdgame/stream-408819382178022206.m3u8?auth_key=1797536816-0-0-f477a4164c20f8a9541ef02623d735cf&arch_hrchy=h1&exp_hrchy=h2&major_anchor_level=common&t_id=037-2026121104165527BE883A272D81389F7A-CLR22f
-#EXTINF:-1 tvg-logo="https://p26.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_d4914bc1daea757ed6838b77407b465d.jpeg?from=3067671334" group-title="抖音直播",欲见 - 新人开播第一天
-http://pull-cold-f5.douyincdn.com/thirdgame/stream-408820474039501673/index.m3u8?expire=1797538618&sign=97f1beee4a1e9b7caa59551ebc23399b&volcSecret=97f1beee4a1e9b7caa59551ebc23399b&volcTime=1797538618&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612110416577A85B32498EE0125913E-fqH0dj
-#EXTINF:-1 tvg-logo="https://p3.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_fcba1dd99ba963be8be4e8a4b6b28384.jpeg?from=3067671334" group-title="抖音直播",miku（贪玩加班版） - K神开播了真的假的！
-http://pull-hls-q13.douyincdn.com/thirdgame/stream-120589804085969726_hiquhd5.m3u8?expire=1797538618&sign=4be45b683325c7bbfe2c0ac8cda36827&major_anchor_level=common&arch_hrchy=h1&exp_hrchy=h1&t_id=037-202612110416577A85B32498EE0125913E-yn3cD0
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_f5a06857ba3a6d51064119bf3dcd6418.jpeg?from=3067671334" group-title="抖音直播",决 - 东部多赛季枪王之王
-http://pull-cold-f5.douyincdn.com/thirdgame/stream-120589941590983529/index.m3u8?expire=1797538618&sign=f2e9bbb8a11467a0df9188a91ba75959&volcSecret=f2e9bbb8a11467a0df9188a91ba75959&volcTime=1797538618&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612110416577A85B32498EE0125913E-EPDuaY
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-i-0813c001_oEEF7AMfEAv8nAntSD6lGxZQAeeWIBW6BQAAOn.jpeg?from=3067671334" group-title="抖音直播",冷困ikun（永劫无间） - 上号就3w
-http://pull-hls-d11.douyincdn.com/thirdgame/stream-408819810669953926.m3u8?expire=1797538618&sign=09c9d3a5f99072759d13d011c9832180&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612110416577A85B32498EE0125913E-OFc8tr
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_6ad14bf80c1ed937eda5f9f547a73720.jpeg?from=3067671334" group-title="抖音直播",栗子弟弟 - 新人主播挑战一天吃十把鸡
-http://pull-hls-d11.douyincdn.com/thirdgame/stream-408820450956149638_hiquhd5.m3u8?expire=1797538618&sign=3bd8e5557957a377e95320b4780c86aa&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-202612110416577A85B32498EE0125913E-xtwl1Y
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_a8159a841c66e17cf07f8f99610f1f93.jpeg?from=3067671334" group-title="抖音直播",oxo（第五人格） - 极品温青/巅七全能屠皇/手把手带你统治庄园！！
-http://pull-hls-f1.douyincdn.com/thirdgame/stream-120589115891909386_hiquhd5/playlist.m3u8?keeptime=00093a80&wsSecret=b6b191df9cec62b9deb421925686455e&wsTime=6b1b08ba&exp_hrchy=w1&arch_hrchy=c2&major_anchor_level=common&t_id=037-202612110416577A85B32498EE0125913E-YoBiJz
-#EXTINF:-1 tvg-logo="https://p3.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_a4c5ab5480c111d4282278408a2fb4dd.jpeg?from=3067671334" group-title="抖音直播",小猫佩奇 - 听说这是新赛季最强上分阵容？
-http://pull-hls-d11.douyincdn.com/thirdgame/stream-408820400355017606.m3u8?expire=1797538618&sign=e58b642f32ef53887782eaab7c6af25f&arch_hrchy=c2&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612110416577A85B32498EE0125913E-rzedj7
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_eabad068f5afcffafb08f4c9e408f9da.jpeg?from=3067671334" group-title="抖音直播",心无所依算不算流浪 - 11
-http://pull-cold-f5.douyincdn.com/thirdgame/stream-408820126683759465/index.m3u8?expire=1797538618&sign=9e24ab769451f8584327dcebfa05e478&volcSecret=9e24ab769451f8584327dcebfa05e478&volcTime=1797538618&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202612110416577A85B32498EE0125913E-fRt49N
-#EXTINF:-1 tvg-logo="https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-i-0813c001_oUAiHDRyGQHsmeI2AvLA0k2JTIeqrACIIhAeDf.jpeg?from=3067671334" group-title="抖音直播",麻将卤蛋.（8314） - 这个卤蛋在干什么？你快来看。。。
-http://pull-hls-t13.douyincdn.com/thirdgame/stream-120588902621512507_liquhd5.m3u8?expire=1797538618&sign=9a70ca71f4eea62e5f2d4ba429f7dc80&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=c2&t_id=037-202612110416577A85B32498EE0125913E-6jypNh
-#EXTINF:-1 tvg-logo="https://p3.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_c6df3bddfe01b7dbfb106b567f05b79f.jpeg?from=3067671334" group-title="抖音直播",RX-百事可乐 - 深夜颜值天团
-http://pull-hls-l26.douyincdn.com/third/stream-408820149500510694_uhd5.m3u8?expire=6b24433a&sign=329ccf204330bf7f1310734106b80659&arch_hrchy=w1&major_anchor_level=common&exp_hrchy=w1&t_id=037-202612110416577A85B32498EE0125913E-KAmSYJ
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/12/10/07/BMjAyNjEyMTAwNzMzMDBfNDA0NzkzMTk5MF8xX2hkNTIwXzU3Ng==_s.jpg" group-title="快手直播",麇懸霧 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/BsIwNvenlxY_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=9609b8573030a58c849d79b2e5289d37&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2022/08/10/07/BMjAyMjA4MTAwNzU1NDFfMjg1MzI1ODUzMl8xX2hkNzk0XzQxNA==_s.jpg" group-title="快手直播",欣儿 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/xa_lPC7Hsqg_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=ab2f7497ccab27954f91f30b0bab8563&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2025/02/06/02/BMjAyNTAyMDYwMjI1MjFfNDQ3MjM0NDQwNl8xX2hkMzU0XzQzNA==_s.jpg" group-title="快手直播",讨厌吃香菜#- - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/MUdeG5EzLus_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=4bec4eb86aa040dc5206e93e5c0753f9&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2025/08/01/23/BMjAyNTA4MDEyMzM0MDBfMTcyODA2Mzk3N18yX2hkNjU5XzUw_s.jpg" group-title="快手直播",阿莲直播 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/KZae-zHDYU0_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=c500b1520ac3bd40b1f4ec97f62e7e8f&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/11/26/14/BMjAyNjExMjYxNDU3MzZfMzc0ODQ1NjQ0OF8xX2hkODVfOTE0_s.jpg" group-title="快手直播",王语婷 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/vvMdeq8nysM_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=4d102ebb7544fbfd0f56f14aa67722ac&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2025/07/17/12/BMjAyNTA3MTcxMjA2NDJfMjY3Mzc1MDQyM18xX2hkNTkwXzY1_s.jpg" group-title="快手直播",笑笑～很甜 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/LWFy-znaveE_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=a6d5a5735e49b1a0fca34c14be729aa0&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/11/16/09/BMjAyNjExMTYwOTQxMzlfNTg5OTMxNDg2M18xX2hkNzQ2XzYzNg==_s.jpg" group-title="快手直播",小薯条 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/y3FoeKUtnLA_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=b5e62df9e86936c19f347d516d24e2a5&tsc=origin&oidc=watchmen&sidc=206077&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/10/23/20/BMjAyNjEwMjMyMDQzMTJfMjQ1MTg0NTc0MV8xX2hkMzg2XzMzMw==_s.jpg" group-title="快手直播",曼曼吖 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/F2VDNetU9tg_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=6e3176befc6cd4b8abccc5d2859e658b&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/11/22/21/BMjAyNjExMjIyMTI3MTlfMjkyOTc3NzI3Nl8xX2hkNTFfMjA0_s.jpg" group-title="快手直播",𣳇一🔮 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/kR4DDVUNL5Y_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=a915fa17397364f18b482e5c903c62d6&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/12/01/23/BMjAyNjEyMDEyMzIzNDVfNTE4NjQyMDkxNl8yX2hkNTQxXzk4Mw==_s.jpg" group-title="快手直播",妍希 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/rexWtgPb1ZA_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=8f9d217436660dc5dd3e8f80ebadbb50&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/10/18/22/BMjAyNjEwMTgyMjU1MDNfNTcyMDk1MDI5Nl8yX2hkODRfNjI1_s.jpg" group-title="快手直播",二妹 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/SCKCf8xfBwU_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=2aa6eb5ea4474b8c1f5045ca1a48750d&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/01/05/00/BMjAyNjAxMDUwMDE0MDVfMjcwNTM2NjM4XzFfaGQxMDlfMTQ=_s.jpg" group-title="快手直播",🎐𓈒柒柒呀∗˚ - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/1khYr5XrA3o_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=74818d9e8252ea6b025181fba5da523f&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/05/09/19/BMjAyNjA1MDkxOTUyMzNfNDY3MzQ4MDQyNV8xX2hkNjgzXzc1NQ==_s.jpg" group-title="快手直播",潇潇月 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/vxgYL2_hxC0_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=575fddadc717a4d1aa3cad3c164b7ecd&tsc=origin&oidc=edgeWm&sidc=207211&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/09/23/17/BMjAyNjA5MjMxNzA1MTdfMjEyMTU2OTY1MF8yX2hkMTkwXzk4NA==_s.jpg" group-title="快手直播",微微一笑 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/lc3EDUDCXic_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=26baa735c6a6ad8fce093f452f0ed281&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/10/02/12/BMjAyNjEwMDIxMjQ0MjFfMzM2NDA5NjE0OF8xX2hkNDQ5XzY1Ng==_s.jpg" group-title="快手直播",欢欢 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/aUUcFvQfcHg_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=334a8dcfd5a9ff6db8f399543f598249&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/11/19/21/BMjAyNjExMTkyMTE5MjNfMjk0MjI4Mzk5OV8yX2hkOTk0XzY5OQ==_s.jpg" group-title="快手直播",sy舞团.太白楼 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/Z9F8lRXc21I_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=5cb018567542fae3b16cbc6b908bc5bd&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/08/18/22/BMjAyNjA4MTgyMjE3NTBfNDcxMTUyMTkyOF8xX2hkNzYyXzYxNA==_s.jpg" group-title="快手直播",呦呦🌼 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/NUDNxBSve0E_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=5d5752a207ab03577bbf773a9e30da43&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2025/07/04/14/BMjAyNTA3MDQxNDE3MTRfMjY2MDY2NDE0OV8yX2hkNTY5XzYwNA==_s.jpg" group-title="快手直播",.懿.飛、 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/nia41lmu00k_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=210bcf1cd6feb8c9dc99177a7cc5d6d3&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/06/25/02/BMjAyNjA2MjUwMjMyMjVfNTU2NjQ5NDM5M18xX2hkODkzXzE1MQ==_s.jpg" group-title="快手直播",Ss水水 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/bWj_yiQ1RLk_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=6778f829d44de4af8c764b9cc3a5edc6&tsc=origin&oidc=watchmen&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/11/01/05/BMjAyNjExMDEwNTEwNTlfMjA5ODc0NzIyOV8xX2hkNTE4XzI5MQ==_s.jpg" group-title="快手直播",妮妮 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/Gq4ri_6vYzc_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=9799a1f2df8e126bd95a5bcfe818aeed&tsc=origin&oidc=edgeWm&sidc=206577&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/12/02/01/BMjAyNjEyMDIwMTA5MDVfMzY1OTU2NTA5Nl8xX2hkMTg3Xzk4OQ==_s.jpg" group-title="快手直播",wa哈哈🕊 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/37iPbNs63rM_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=8d4d091da285bf82fcae107ef5cf057b&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/10/21/07/BMjAyNjEwMjEwNzE0NDdfNTgzMTQyOTQ3Nl8xX2hkMTAzXzkwMw==_s.jpg" group-title="快手直播",🌶️浪浪.单身吖 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/SFvYa6EY8lk_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=6de7c7c6c27dad86343c472807ee2fbc&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/11/25/07/BMjAyNjExMjUwNzE2MTFfOTA1MzE2Nzg5XzFfaGQ0OTNfNDMx_s.jpg" group-title="快手直播",—梵希 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/UY9PfPXxeI8_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=3f5f97c1342a8de669f19479dd7b099d&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2025/09/18/18/BMjAyNTA5MTgxODE1MTdfNjg3MDQ5MDg0XzFfaGQ5NTJfMzk2_s.jpg" group-title="快手直播",山里红 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/RgVHB9z0oPA_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=ad9f3c0cbf61d31f3accf46cc6c329ad&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2025/08/25/02/BMjAyNTA4MjUwMjM1MDhfMTk1MjYyNDc3M18yX2hkNTQxXzcw_s.jpg" group-title="快手直播",橘子🍊 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/BXiNImp1W04_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=7daa9dd657a0efe4871f3c8b02957803&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2025/12/05/15/BMjAyNTEyMDUxNTE4MDdfNzM2MTg3MTc3XzJfaGQyMjlfNjY=_s.jpg" group-title="快手直播",燕子💃才艺主播🎤👋 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/DBGuRHkL2zw_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=d41904365fd24cc34ba1fd61da36681e&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/04/28/12/BMjAyNjA0MjgxMjU4NDlfMTM5Mzc5NTUzXzFfaGQ5MzhfNjQ4_s.jpg" group-title="快手直播",＠*..🎊❤️❤️ - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/wcEEc3RVQYE_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=673efb73901570fdedcfcbc4432e7b85&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2025/07/20/15/BMjAyNTA3MjAxNTQ1NTBfMzQ0NjY0MTYwXzJfaGQ3MjdfNzI1_s.jpg" group-title="快手直播",双儿/与世无争/219 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/hpPn1RXTB1o_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=757c2b85bfd4efbb77e74eff10142922&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/08/02/02/BMjAyNjA4MDIwMjQ4MTBfNjk0MTA3MDc1XzFfaGQzODhfMjM4_s.jpg" group-title="快手直播",妖妖（baby） - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/HqFAjzwAyEI_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=315ee7a86a6efdb257c7f9f8a8248c03&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2021/08/01/16/BMjAyMTA4MDExNjEzMzBfNzU5NjI4Njg1XzJfaGQ2OTZfNjg3_s.jpg" group-title="快手直播",爱的浪漫的樱花 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/iWbt3Y7jLoA_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=ffb8dbd419a2b36c39c75a6468c921b5&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/11/16/01/BMjAyNjExMTYwMTEzMTZfMTA2ODIyMjYzNl8xX2hkNzQ3XzI0Nw==_s.jpg" group-title="快手直播",老公出轨我直播 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/IZHSHOyhymE_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=04cf4d826cac654a28cfe8991008922f&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/08/21/00/BMjAyNjA4MjEwMDI5NTlfMTU4MzMxNjdfMV9oZDI3N182OTQ=_s.jpg" group-title="快手直播",露娜娜 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/Dh_QVIMs1uw_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=4fdb137d268416662b9df12dd0f21b70&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/07/26/20/BMjAyNjA3MjYyMDQwMjJfNDQ2NjE0NjI5MF8xX2hkNjU3XzY4NQ==_s.jpg" group-title="快手直播",莉宝 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/MsvLcwwfoeg_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=420b23ebced61c1e93655de6af67ac4e&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/12/02/00/BMjAyNjEyMDIwMDUyNDFfNTY1NTMxNDM0MV8xX2hkNDcwXzcxMg==_s.jpg" group-title="快手直播",肉脸猫 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/d_0OnofsVyg_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=d1fb3f8a5540296ce14a049696358c86&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2024/09/18/13/BMjAyNDA5MTgxMzI0MzZfNzUyMzA2MF8xX2hkOTc3XzU5MQ==_s.jpg" group-title="快手直播",琪子吖 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/F967pQLF3RQ_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=edf4d64049d7dcaadd4b3ed0b89d082a&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/07/02/17/BMjAyNjA3MDIxNzQxNDBfMTIzNTc1Mjc5MV8xX2hkN184Nw==_s.jpg" group-title="快手直播",小优 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/yQ9fvEEkhys_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=d82135bca5ecf8880105b280cc31e75c&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/12/10/03/BMjAyNjEyMTAwMzE0NTdfMjUyMjg2MDM5NF8xX2hkMTMxXzY0NA==_s.jpg" group-title="快手直播",小u - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/923EJvGTrXQ_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=0b84c4f4a44f5b32cbd0c8b2c5758523&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/08/02/23/BMjAyNjA4MDIyMzMxNDBfNDk2MTY3MDczN18yX2hkNTNfMg==_s.jpg" group-title="快手直播",欢初雪飘落 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/sxmj5UV5b1w_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=09f4c14060a0743c69edc9cbec2b7ca4&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2021/12/14/18/BMjAyMTEyMTQxODQ5NDFfMTU2NDk1NzYxMV8yX2hkMjYzXzI3MQ==_s.jpg" group-title="快手直播",小仙女小号 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/8Sx-WfFkiN4_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=17cd7d4cab2afcba8d5151d7894bd5c6&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/09/14/12/BMjAyNjA5MTQxMjU3MTlfNTcwOTcyMzQ2NF8xX2hkMjk1XzYxNA==_s.jpg" group-title="快手直播",芙安🍃（妮儿💃🏼） - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/cgb9rETjNss_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=7a98847c55214308ae0f4cbdf9865c43&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/12/01/07/BMjAyNjEyMDEwNzM3NDJfNTkzNDYwODA0M18xX2hkOTk1XzE5OA==_s.jpg" group-title="快手直播",晚晚 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/UktF8M5e2sI_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=8abef06a7f63080e35efa5797212b039&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/11/29/02/BMjAyNjExMjkwMjE1MDVfMjg4NjcyOTExXzFfaGQyNTZfMjI4_s.jpg" group-title="快手直播",a小愉（17） - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/YxAgvAgaOV8_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=f1cc4effebdc641b98c2cbe76a1b3f2a&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2025/03/23/00/BMjAyNTAzMjMwMDUzMDBfNjUwNjYyMTU5XzFfaGQ3OTFfNDU4_s.jpg" group-title="快手直播",糖•宝、 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/goVd92M6xig_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=0340056b90461c5aa08389ed34590406&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/08/26/15/BMjAyNjA4MjYxNTE2NDdfNDIwNzQ2MjQ4NV8xX2hkNTY3XzI2Ng==_s.jpg" group-title="快手直播",小姨姐姐 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/TKDsqWjdXhU_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=a45693b70066ec653d3000f566ec0377&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/12/04/17/BMjAyNjEyMDQxNzQzMDZfMjQ5MzUyNDcxMF8xX2hkNTkyXzM3NA==_s.jpg" group-title="快手直播",极昼·彤彤 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/YPsENnYkEfc_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=2f405e8cc563e2219427fed2a820bf15&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2025/07/05/09/BMjAyNTA3MDUwOTAzMjFfMTYwNTQ3OTM5XzFfaGQ3NTJfMTE2_s.jpg" group-title="快手直播",雯雯饱饱🍟 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/OMwTJ4OWjFI_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=625caf844e357c23e2379ec68746ee60&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/12/10/04/BMjAyNjEyMTAwNDM2MzhfNTc2OTA4NDY0Ml8xX2hkNzMzXzI1_s.jpg" group-title="快手直播",橘子🍊 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/ZoIpl83BJck_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=496753a8cd9cbdf8bce0565a2ed03666&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/06/11/18/BMjAyNjA2MTExODA2MDJfMjMxNTg4NDU0Ml8xX2hkMzQyXzQ2NQ==_s.jpg" group-title="快手直播",山君玉儿❤️小号 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/a6nQhL3k0fU_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=ee29a30b4c135ba51060f46b23899ddb&tsc=origin&oidc=edgeWm&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/09/20/04/BMjAyNjA5MjAwNDUyMTNfMjk4NDMxNTEyNF8xX2hkMTYzXzMzNA==_s.jpg" group-title="快手直播",依依 💖 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/-38C02gNm-0_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=76fe6e68ce751cb501763aa2e2112a8e&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2023/10/09/19/BMjAyMzEwMDkxOTU3NTlfNjY4MzA0NzM3XzJfaGQ2MjdfOTE3_s.jpg" group-title="快手直播",犟驴儿 - 快手直播
-https://hw-origin.pull.yximgs.com/gifshow/FL4xKejeiB8_ShowAvcHdL0.flv?hwTime=6b1c5a38&hwSecret=fa444db922b96f399a926ae42cfbd945&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/294636272-294636272-1265453152455360512-589396000-10057-A-0-1-imgplus/20261211041617.jpg" group-title="虎牙直播",狂鸟丶楚河-90327 - 虎牙直播
-https://baheyi.pages.dev/huya/998
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1483389481-1483389481-6371109308125413376-2966902418-10057-A-0-1-imgplus/20261211041617.jpg" group-title="虎牙直播",狂鸟丶单身狗-90327 - 虎牙直播
-https://baheyi.pages.dev/huya/482
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/500066171-500066171-2147767850280943616-1000255798-10057-A-0-1-imgplus/20261211041114.jpg" group-title="虎牙直播",小飒电竞丶董小飒 - 虎牙直播
-https://baheyi.pages.dev/huya/13579
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1049/4d/ec3add7d2b61dd7d5cf4fdbab8c4fe_3_2356_1796715348.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:880214", 虎牙斯诺克 - 吴宜泽VS特鲁姆普    2026斯诺克英锦赛
-https://baheyi.pages.dev/huya/880214
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199656348805-1199656348805-5843187991278780416-2399312821066-10057-A-0-1/20261211041605.jpg" group-title="虎牙直播",轩子巨2猪 - 虎牙直播
-https://baheyi.pages.dev/huya/520819
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1070/36/d7cfeb6cf06fcc31006b76e6244ca0_2_1663_1786395304.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:156843", 小酒窝翁馨 - 虎牙直播
-https://baheyi.pages.dev/huya/156843
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1074/5a/e11b2f2ac234c5701f291941bafd0f_2_2336_1788523772.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:326513", LING露雪【世1老六】 - 虎牙直播
-https://baheyi.pages.dev/huya/326513
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1016578758-1016578758-4366172519418298368-2033280972-10057-A-0-1-imgplus/20261211041605.jpg" group-title="虎牙直播",微竞-芜湖神【0172】 - 虎牙直播
-https://baheyi.pages.dev/huya/353322
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1008/9e/b8858dc09fbe65195fb9a14c031dc1_0_1796807022.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:703000", 幻灭 - 虎牙直播
-https://baheyi.pages.dev/huya/703000
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199527317608-1199527317608-5289003220000047104-2399054758672-10057-A-0-1-imgplus/20261211041617.jpg" group-title="虎牙直播",夏乔恩Q-Q - 虎牙直播
-https://baheyi.pages.dev/huya/253896
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1003/85/6b58f18b891a85f488ec37fef580b7_1663_1777461843.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:347309", 随风巽、阮阮 - 虎牙直播
-https://baheyi.pages.dev/huya/347309
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1059/39/0f2af6adb4ea454549c105cc1a11b4_4079_1782722620.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:24275469", Cute-头号可爱 - 虎牙直播
-https://baheyi.pages.dev/huya/24275469
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1014/ee/55d8a1c983c0582a1cf89af3d9a0f3_2336_1789998546.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31383751", Ak-宗师【国1镜】 - 虎牙直播
-https://baheyi.pages.dev/huya/31383751
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1060/6c/410d48c9eb48421dd85dea73bc3656_7_1796197308.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:310112", Sdn - 虎牙直播
-https://baheyi.pages.dev/huya/310112
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1013/0d/b579da5cb7196acdb2e83f264779f9_0_1691420266.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:573149", 夜刀神ovo - 虎牙直播
-https://baheyi.pages.dev/huya/573149
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1259526115122-1259526115122-4727459310022426624-2519052353700-10057-A-0-1/20261211041557.jpg?sign=f9jB2rRgYXnlfmfTqpGcXHWTyB1hPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc1NyZ0PTE3OTY5MzM3NTcmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMjU5NTI2MTE1MTIyLTEyNTk1MjYxMTUxMjItNDcyNzQ1OTMxMDAyMjQyNjYyNC0yNTE5MDUyMzUzNzAwLTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNTU3LmpwZw==" group-title="虎牙直播",茶酱c - 虎牙直播
-https://baheyi.pages.dev/huya/291402
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1023/64/6714f484a8ef2fec0f16dcad2e0fbc_1663_1757594045.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:125319", HR-林十七 - 虎牙直播
-https://baheyi.pages.dev/huya/125319
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1039/b2/f7a27be6dec5ca5c36fc1f5a71eec5_4079_1783395392.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:6952", 盛世-仙女湖 - 虎牙直播
-https://baheyi.pages.dev/huya/6952
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1784500555-1784500555-7664371523418849280-3569124566-10057-A-0-1-imgplus/20261211041606.jpg" group-title="虎牙直播",魔创-雅一儿【许仙】 - 虎牙直播
-https://baheyi.pages.dev/huya/52033
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1036/17/242dcd0ef3c7032e85db886e1f849c_5485_1796811322.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:428237", 圣逸-轩哥哥 - 虎牙直播
-https://baheyi.pages.dev/huya/428237
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1259517233171-1259517233171-4689311620952752128-2519034589798-10057-A-0-1-imgplus/20261211041611.jpg" group-title="虎牙直播",分析师夜光 - 虎牙直播
-https://baheyi.pages.dev/huya/136946
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1058/c3/7dab22cb78f1b85b7037b972035db9_1663_1742654402.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:621740", 小涵涵【旺旺仙涵】 - 虎牙直播
-https://baheyi.pages.dev/huya/621740
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199601740745-1199601740745-5608648159480774656-2399203604946-10057-A-0-1/20261211041609.jpg" group-title="虎牙直播",集美星星【ZKL】 - 虎牙直播
-https://baheyi.pages.dev/huya/521215
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1032/07/52e2c776a28406363b193caec9bac3_4079_1778740020.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:52647", Dae-感觉至上 - 虎牙直播
-https://baheyi.pages.dev/huya/52647
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1089/0a/173352b0e3f9b5cf773e919cd09053_2336_1792377391.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31409019", 白瑞【国服猴子】 - 虎牙直播
-https://baheyi.pages.dev/huya/31409019
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/79299770-79299770-340589918730321920-158722996-10057-A-0-1/20261211041612.jpg" group-title="虎牙直播",保镖-大镖客DBKiLL - 虎牙直播
-https://baheyi.pages.dev/huya/816515
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1149399980-1149399980-4936635324123054080-2298923416-10057-A-0-1/20261211041605.jpg" group-title="虎牙直播",李阿特7 - 虎牙直播
-https://baheyi.pages.dev/huya/215609
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1066/7a/cab563deead0e858d0912719189001_1663_1794931142.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:10199", 九九酱zZ - 虎牙直播
-https://baheyi.pages.dev/huya/10199
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1388474069-1388474069-5963450717699047424-2777071594-10057-A-0-1/20261211041544.jpg" group-title="虎牙直播",武林萌主唐小姐 - 大家好 我曾小咸又回来啦
-https://baheyi.pages.dev/huya/11336726
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1004/c2/dd02cfde911e20b7959b3a526bc1d0_4079_1796265616.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:168212", 星晴-全是美女 - 虎牙直播
-https://baheyi.pages.dev/huya/168212
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1015/79/f93932a590d515f0cfe31a72175088_2336_1794542289.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31413120", Ak故氏-全国服射手 - 虎牙直播
-https://baheyi.pages.dev/huya/31413120
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/2290935393-2290935393-9839492590183907328-4581994242-10057-A-0-1/20261211041558.jpg?sign=4qYxjenVRf7Xs9irJpEHU8nbyQdhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc1OCZ0PTE3OTY5MzM3NTgmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8yMjkwOTM1MzkzLTIyOTA5MzUzOTMtOTgzOTQ5MjU5MDE4MzkwNzMyOC00NTgxOTk0MjQyLTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNTU4LmpwZw==" group-title="虎牙直播",TG-简乐【好歪哟】 - 虎牙直播
-https://baheyi.pages.dev/huya/317846
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199550707498-1199550707498-5389462032607084544-2399101538452-10057-A-0-1-imgplus/20261211041617.jpg" group-title="虎牙直播",女子世界冠军石春侠 - 虎牙直播
-https://baheyi.pages.dev/huya/564185
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1042/56/094da7aa90e207460dff73223175a1_5485_1796811280.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:621380", 天龙russell - 虎牙直播
-https://baheyi.pages.dev/huya/621380
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1080/90/91588192d731d63e2842031fe7e4d0_1663_1768845064.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:729318", 【廖小白】 - 虎牙直播
-https://baheyi.pages.dev/huya/729318
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199566508543-1199566508543-5457327004124708864-2399133140542-10057-A-0-1/20261211041604.jpg" group-title="虎牙直播",集美乔治【ZKL】【宝妻】 - 虎牙直播
-https://baheyi.pages.dev/huya/92269
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1082/01/0ebf659d7f1ad129ca9069864a0c75_2336_1796896648.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31367780", Ak-阿辰 - 虎牙直播
-https://baheyi.pages.dev/huya/31367780
-#EXTINF:-1 tvg-logo="https://hs-live-cover.msstatic.com/huyalive/1199512913311-1199512913311-5227137235463176192-2399025950078-10057-A-0-1/20261211041614_13789.jpg?auth_key=1796933774-1-0-4378bdadb52c21bf051b8de192a9b29c" group-title="虎牙直播",盛世-狂浪 - 虎牙直播
-https://baheyi.pages.dev/huya/423876
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1065/ee/4d505496a754c5948bbdb4949d6737_1_1795768900.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:124952", 小豪死歌 - 虎牙直播
-https://baheyi.pages.dev/huya/124952
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199578817915-1199578817915-5510195354299006976-2399157759286-10057-A-0-1/20261211041554.jpg" group-title="虎牙直播",光头阿强球理解说 - 虎牙直播
-https://baheyi.pages.dev/huya/28962587
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1029/6f/08dc5c610bdc5271ec2e674710441c_1663_1731327182.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:157145", 源水-吃饱饱【胖丫】 - 虎牙直播
-https://baheyi.pages.dev/huya/157145
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1239544172782-1239544172782-11139390817712472064-2479088469020-10057-A-0-1/20261211041556.jpg" group-title="虎牙直播",小奶瓶猫猫 - 虎牙直播
-https://baheyi.pages.dev/huya/31031545
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1045/17/c1c6198a1ca806c4fbce0fc2be72c1_2336_1796008731.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31437410", 故氏【全国服射手】 - 虎牙直播
-https://baheyi.pages.dev/huya/31437410
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1543628985-1543628985-6629836007732674560-3087381426-10057-A-0-1-imgplus/20261211041612.jpg" group-title="虎牙直播",RDZ-Jiale嘉乐 - 虎牙直播
-https://baheyi.pages.dev/huya/459804
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/2224776267-2224776267-7717242008296650423-4449675990-10057-A-1796896836-1/20261211041548.jpg?sign=T3GPQ81AJ/QZlEqrIuaaS7NpYPxhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc0OSZ0PTE3OTY5MzM3NDkmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8yMjI0Nzc2MjY3LTIyMjQ3NzYyNjctNzcxNzI0MjAwODI5NjY1MDQyMy00NDQ5Njc1OTkwLTEwMDU3LUEtMTc5Njg5NjgzNi0xLzIwMjYxMjExMDQxNTQ4LmpwZw==" group-title="虎牙直播",疯奶丶大硕 - 虎牙直播
-https://baheyi.pages.dev/huya/100011
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199661106293-1199661106293-5863621246649892864-2399322336042-10057-A-0-1-imgplus/20261211041614.jpg" group-title="虎牙直播",郭燃台球 - 虎牙直播
-https://baheyi.pages.dev/huya/31107095
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1030/41/39fb2e647f3be3e7b28e56871abca3_0_1788488287.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:880351", 虎牙精舞门 - 全天热舞 每日营业！
-https://baheyi.pages.dev/huya/880351
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1799757692-1799757692-7729900427864440832-3599638840-10057-A-0-1/20261211041556.jpg" group-title="虎牙直播",集美太守【ZKL】601 - 虎牙直播
-https://baheyi.pages.dev/huya/520047
-#EXTINF:-1 tvg-logo="https://hs-live-cover.msstatic.com/huyalive/1199603136533-1199603136533-5614643023292923904-2399206396522-10057-A-0-1/20261211041600_4856.jpg?auth_key=1796933760-1-0-b54c84d7d3869e85fc8ce7b677a9c66c" group-title="虎牙直播",星镜-沐沐 - 虎牙直播
-https://baheyi.pages.dev/huya/125692
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1047/34/12a6b905d70241d3044a3a979e7202_2_7185_1796787737.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:149839", 晴天piupiu - 虎牙直播
-https://baheyi.pages.dev/huya/149839
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199515700287-1199515700287-5239107206237913088-2399031524030-10057-A-0-1/20261211041614.jpg?sign=uZHA2vkvdQOBZ6ekWq6c1vk0+GxhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc3NCZ0PTE3OTY5MzM3NzQmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NTE1NzAwMjg3LTExOTk1MTU3MDAyODctNTIzOTEwNzIwNjIzNzkxMzA4OC0yMzk5MDMxNTI0MDMwLTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNjE0LmpwZw==" group-title="虎牙直播",画画宝贝OvO - 虎牙直播
-https://baheyi.pages.dev/huya/347457
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1037/e9/c84cd326c3600ee342061643ad5242_1663_1723539542.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:128425", 仙女-旺财宝宝 - 虎牙直播
-https://baheyi.pages.dev/huya/128425
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1011/a4/532a7a569da281024e99d2711b21e7_0_1796594595.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:880625", 虎牙斯诺克副舞台 - 特鲁姆普VS奥沙利文    2026斯诺克英锦赛
-https://baheyi.pages.dev/huya/880625
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1601630796-1601630796-6878951889086447616-3203385048-10057-A-0-1/20261211041559.jpg" group-title="虎牙直播",小秋【1995】 - 虎牙直播
-https://baheyi.pages.dev/huya/651533
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1591942650-1591942650-6837341618857574400-3184008756-10057-A-0-1/20261211041602.jpg?sign=zaM/G04pjhfefxZc7el/vl6+0F1hPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc2MyZ0PTE3OTY5MzM3NjMmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xNTkxOTQyNjUwLTE1OTE5NDI2NTAtNjgzNzM0MTYxODg1NzU3NDQwMC0zMTg0MDA4NzU2LTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNjAyLmpwZw==" group-title="虎牙直播",微竞-呆呆 - 虎牙直播
-https://baheyi.pages.dev/huya/616702
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1081951-1081951-4646944160874496-2287358-10057-A-0-1/20261211041555.jpg?sign=6trHUn2fpsHAE8itoVwPBiiHHOZhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc1NSZ0PTE3OTY5MzM3NTUmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMDgxOTUxLTEwODE5NTEtNDY0Njk0NDE2MDg3NDQ5Ni0yMjg3MzU4LTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNTU1LmpwZw==" group-title="虎牙直播",优凡丶颖儿 - 虎牙直播
-https://baheyi.pages.dev/huya/125748
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1041/53/37f71d41b015cbb04a61ff5fc59c13_1663_1767582902.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:156935", HX-凌朵朵【卿】 - 虎牙直播
-https://baheyi.pages.dev/huya/156935
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1001/77/c0cfdfd2d17aeaba68849668190bcd_2_9449_1786085451.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:189749", 玖玖超级乖 - 虎牙直播
-https://baheyi.pages.dev/huya/189749
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199657592299-1199657592299-5848528757341552640-2399315308054-10057-A-0-1-imgplus/20261211041609.jpg" group-title="虎牙直播",老王说台球147 - 虎牙直播
-https://baheyi.pages.dev/huya/30950161
-#EXTINF:-1 tvg-logo="https://hs-live-cover.msstatic.com/huyalive/2465502178-2465502178-10589251222726770688-4931127812-10057-A-0-1/20261211041609_5897.jpg?auth_key=1796933769-1-0-c3b4183e2bbda95afeb82b84a8ab9b15" group-title="虎牙直播",绮夏【刘绮夏】 - 虎牙直播
-https://baheyi.pages.dev/huya/291326
-#EXTINF:-1 tvg-logo="https://hs-live-cover.msstatic.com/huyalive/1199667580644-1199667580644-5891428372457717760-2399335284744-10057-A-0-1/20261211041611_874.jpg?auth_key=1796933771-1-0-7159fcb517c7b4fb7e797e3409fd5ead" group-title="虎牙直播",是大白、 - 虎牙直播
-https://baheyi.pages.dev/huya/31372316
-#EXTINF:-1 tvg-logo="https://hs-live-cover.msstatic.com/huyalive/1199522786755-1199522786755-5269543354542063616-2399045696966-10057-A-0-1/20261211041603_6349.jpg?auth_key=1796933763-1-0-486291cb5a7b2807778afead3c945773" group-title="虎牙直播",尤熙o - 虎牙直播
-https://baheyi.pages.dev/huya/158256
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1057/af/2e4118ee87f28b2c8ab64e92a22fd0_1663_1786529703.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:159452", 书香丶小芮 - 虎牙直播
-https://baheyi.pages.dev/huya/159452
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1047/bc/bc06fb8973906c9c1292df49a49a18_3_393_1769150499.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:528300", 安德罗妮丶 - 虎牙直播
-https://baheyi.pages.dev/huya/528300
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199660762435-1199660762435-5862144387785424896-2399321648326-10057-A-0-1/20261211041614.jpg?sign=AD/wpqg28Soc0gorB362ulWX9kNhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc3NCZ0PTE3OTY5MzM3NzQmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NjYwNzYyNDM1LTExOTk2NjA3NjI0MzUtNTg2MjE0NDM4Nzc4NTQyNDg5Ni0yMzk5MzIxNjQ4MzI2LTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNjE0LmpwZw==" group-title="虎牙直播",云端体育 - 虎牙直播
-https://baheyi.pages.dev/huya/31189969
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1394565204-1394565204-5989611943319568384-2789253864-10057-A-0-1/20261211041609.jpg" group-title="虎牙直播",小木子先生丶 - 铁齿铜ya纪晓岚 经典铁三角组合
-https://baheyi.pages.dev/huya/11342396
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199604038422-1199604038422-5618516607052546048-2399208200300-10057-A-0-1/20261211041609.jpg?sign=G10k1SQrbnucCZOrGz4yvwztga9hPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc2OSZ0PTE3OTY5MzM3Njkmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NjA0MDM4NDIyLTExOTk2MDQwMzg0MjItNTYxODUxNjYwNzA1MjU0NjA0OC0yMzk5MjA4MjAwMzAwLTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNjA5LmpwZw==" group-title="虎牙直播",拾光、是点妹 - 虎牙直播
-https://baheyi.pages.dev/huya/152746
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1074/0a/54546ccc37d07fa5c1d0adacf21945_1663_1766933943.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:701524", 百川-大妮【幸运】 - 虎牙直播
-https://baheyi.pages.dev/huya/701524
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/953496731-953496731-4095237276487909376-1907116918-10057-A-0-1/20261211041604.jpg" group-title="虎牙直播",正恒-幸运苏苏 - 虎牙直播
-https://baheyi.pages.dev/huya/405274
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199660738266-1199660738266-5862040582720847872-2399321599988-10057-A-0-1/20261211041602.jpg?sign=nsAtQP1qtQ91yhsxJWT2VPbaGeNhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc2MyZ0PTE3OTY5MzM3NjMmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NjYwNzM4MjY2LTExOTk2NjA3MzgyNjYtNTg2MjA0MDU4MjcyMDg0Nzg3Mi0yMzk5MzIxNTk5OTg4LTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNjAyLmpwZw==" group-title="虎牙直播",李忠【斯诺克解说】 - 虎牙直播
-https://baheyi.pages.dev/huya/31088698
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1531433300-1531433300-6577455939505356800-3062990056-10057-A-0-1-imgplus/20261211041558.jpg" group-title="虎牙直播",AG绝迹 - 虎牙直播
-https://baheyi.pages.dev/huya/115959
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199661502249-1199661502249-5865321864720547840-2399323127954-10057-A-0-1-imgplus/20261211041615.jpg" group-title="虎牙直播",欣欣子子【AJ】 - 虎牙直播
-https://baheyi.pages.dev/huya/158697
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1014/ab/b6dda18f074027a1c3c4ed3146542d_1663_1795366444.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:159365", 猫小猫【新人板】 - 虎牙直播
-https://baheyi.pages.dev/huya/159365
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1183437316-1183437316-5082824569086017536-2366998088-10057-A-0-1/20261211041613.jpg" group-title="虎牙直播",QG-清花花丶 - 虎牙直播
-https://baheyi.pages.dev/huya/52291
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1037/da/3ffb5943032b44d3d36112f0e8d24d_2336_1796623766.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:158927", DT丶咕噜-国1公孙离 - 虎牙直播
-https://baheyi.pages.dev/huya/158927
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1673079837-1673079837-7185823183512010752-3346283130-10057-A-0-1/20261211041605.jpg?sign=12kGl2XcGV1/6G6h6D1cdwAUTphhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc2NSZ0PTE3OTY5MzM3NjUmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xNjczMDc5ODM3LTE2NzMwNzk4MzctNzE4NTgyMzE4MzUxMjAxMDc1Mi0zMzQ2MjgzMTMwLTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNjA1LmpwZw==" group-title="虎牙直播",樱樱斯诺克 - 虎牙直播
-https://baheyi.pages.dev/huya/12379121
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/103291603-103291603-443634056836415488-206706662-10057-A-0-1-imgplus/20261211041608.jpg" group-title="虎牙直播",狂鸟丶飞机文 - 虎牙直播
-https://baheyi.pages.dev/huya/155525
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1394575534-1394575534-5989656310331736064-2789274524-10057-A-0-1/20261211041609.jpg" group-title="虎牙直播",周星星 - 【周星星】星爷经典不间断
-https://baheyi.pages.dev/huya/11342412
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1083/8e/5dfdf2c353b48f07e294f112de6166_1663_1787313603.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:516130", 林肉肉【爆米花】 - 虎牙直播
-https://baheyi.pages.dev/huya/516130
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1065/f5/2b58963d5d05430a6669550cfa1552_1_1697602106.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:128576", 曙望-叶澈 - 虎牙直播
-https://baheyi.pages.dev/huya/128576
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1040/84/f1e583d0e0192cb38318bf10338db6_2336_1789722048.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:157428", TG-邵小雨【福气包】 - 虎牙直播
-https://baheyi.pages.dev/huya/157428
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1083/cd/c369346a788ab2670b4c765f388a71_1749_1747623611.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:417221", 虎牙怂俊 - 虎牙直播
-https://baheyi.pages.dev/huya/417221
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1279521573145-1279521573145-16820321292510035968-2559043269746-10057-A-0-1/20261211041613.jpg" group-title="虎牙直播",六度解说 - 虎牙直播
-https://baheyi.pages.dev/huya/30242285
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1058/e2/0ebde2a58b4d3447ed892da14b7f36_2633_1796696077.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31434819", 琼明-慕瑶 - 虎牙直播
-https://baheyi.pages.dev/huya/31434819
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1004/11/32c8c0027a2c96f166bd9b354bd2e8_1663_1784769482.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:109943", 梦见了乔 - 虎牙直播
-https://baheyi.pages.dev/huya/109943
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/994823755-994823755-4272735493008916480-1989770966-10057-A-0-1-imgplus/20261211041605.jpg" group-title="虎牙直播",高能-宠粉狂魔教练 - 虎牙直播
-https://baheyi.pages.dev/huya/746154
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1008/d3/11d70cfb53f7bd5f1ff0f7a076bd01_2336_1791971296.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:18598574", 鱼跃-喬爺【乔狐狸】 - 虎牙直播
-https://baheyi.pages.dev/huya/18598574
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1016/26/2187048dcd81ac7a1a051325292385_5485_1762800211.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:152635", MT丶王也 - 虎牙直播
-https://baheyi.pages.dev/huya/152635
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1099531739754-1099531739754-86380287767871488-2199063602964-10057-A-0-1-imgplus/20261211041609.jpg" group-title="虎牙直播",虎牙斯诺克1号桌 - 2026斯诺克单局限时赛-1号桌
-https://baheyi.pages.dev/huya/20072620
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1279548307974-1279548307974-16935146508729188352-2559096739404-10057-A-0-1/20261211041559.jpg" group-title="虎牙直播",悠悠爱电影 - 虎牙直播
-https://baheyi.pages.dev/huya/30611864
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1061/30/e9a559250034e7b8bc224b0c4c8d6c_1663_1782804963.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:159354", QY-浅夏 - 虎牙直播
-https://baheyi.pages.dev/huya/159354
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199620179117-1199620179117-5687840364212256768-2399240481690-10057-A-0-1/20261211041617.jpg" group-title="虎牙直播",海斗养老院-小张妹 - 虎牙直播
-https://baheyi.pages.dev/huya/30903336
-#EXTINF:-1 tvg-logo="https://hs-live-cover.msstatic.com/huyalive/977185672-977185672-4196980503359782912-1954494800-10057-A-0-1/20261211041557_1367.jpg?auth_key=1796933757-1-0-8ed677c7e6d677b8cd790b05cd114e2b" group-title="虎牙直播",拾光、是黑妹 - 虎牙直播
-https://baheyi.pages.dev/huya/53025
-#EXTINF:-1 tvg-logo="https://hs-live-cover.msstatic.com/huyalive/1199663870875-1199663870875-5875495035927003136-2399327865206-10057-A-0-1/20261211041607_6440.jpg?auth_key=1796933767-1-0-ef29f96433854053001f0e849dd82add" group-title="虎牙直播",面包脑袋鸭 - 虎牙直播
-https://baheyi.pages.dev/huya/31237813
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199655480461-1199655480461-5839458482197102592-2399311084378-10057-A-0-1/20261211041607.jpg?sign=S8osMvi3gd+3UCyDM5tUUGQLs/phPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc2OCZ0PTE3OTY5MzM3Njgmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NjU1NDgwNDYxLTExOTk2NTU0ODA0NjEtNTgzOTQ1ODQ4MjE5NzEwMjU5Mi0yMzk5MzExMDg0Mzc4LTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNjA3LmpwZw==" group-title="虎牙直播",梦马台球 - 虎牙直播
-https://baheyi.pages.dev/huya/30823837
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199650751001-1199650751001-5819145606169362432-2399301625458-10057-A-0-1/20261211041608.jpg" group-title="虎牙直播",涂涂观影团 - 虎牙直播
-https://baheyi.pages.dev/huya/30513350
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1069/31/62025946b425435e4d522e59b68df5_1663_1790775242.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31391002", 仙女-绵糯 - 虎牙直播
-https://baheyi.pages.dev/huya/31391002
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199628838642-1199628838642-5725032740886151168-2399257800740-10057-A-0-1/20261211041612.jpg?sign=EgLK05zJx5m7EnHN1z3kTiuW5uFhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc3MiZ0PTE3OTY5MzM3NzImcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NjI4ODM4NjQyLTExOTk2Mjg4Mzg2NDItNTcyNTAzMjc0MDg4NjE1MTE2OC0yMzk5MjU3ODAwNzQwLTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNjEyLmpwZw==" group-title="虎牙直播",QG-小六六 - 虎牙直播
-https://baheyi.pages.dev/huya/159319
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1006/5c/8a4f27ba78bb33f0dee00da99f88d3_2336_1795483015.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:157483", Up-孤心【国1玄策】 - 虎牙直播
-https://baheyi.pages.dev/huya/157483
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199525170730-1199525170730-5279782449201545216-2399050464916-10057-A-0-1/20261211041612.jpg" group-title="虎牙直播",QQ飞车端游开箱冠军 - 虎牙直播
-https://baheyi.pages.dev/huya/20218960
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199600383157-1199600383157-5602817363419332608-2399200889770-10057-A-0-1-imgplus/20261211041601.jpg" group-title="虎牙直播",围球夜话 - 虎牙直播
-https://baheyi.pages.dev/huya/30608702
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199561177177-1199561177177-5434428961511702528-2399122477810-10057-A-0-1/20261211041550.jpg?sign=wGRBMysqq+cdz2kebMyfzZufWqZhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc1MCZ0PTE3OTY5MzM3NTAmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NTYxMTc3MTc3LTExOTk1NjExNzcxNzctNTQzNDQyODk2MTUxMTcwMjUyOC0yMzk5MTIyNDc3ODEwLTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNTUwLmpwZw==" group-title="虎牙直播",蛮多的功夫 - 庆yu年2 与范闲再探庙堂江湖
-https://baheyi.pages.dev/huya/23740156
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1067/de/0771fb748217f6848dc904a5777b06_1663_1794433022.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:237627", 畅心吖【球球五金店】 - 虎牙直播
-https://baheyi.pages.dev/huya/237627
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1042/6f/3626ef611e990cbbcefab8e1bbc561_1_1796297031.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:660000", 虎牙英雄联盟赛事 - 【预告】29日4点 S16瑞士轮第五日
-https://baheyi.pages.dev/huya/660000
-#EXTINF:-1 tvg-logo="https://hs-live-cover.msstatic.com/huyalive/1199669941776-1199669941776-7712704310068610284-2399340007008-10057-A-1796932572-1/20261211041609_197.jpg?auth_key=1796933769-1-0-9ee0fa7d67b08185f41a2f63441d281d" group-title="虎牙直播",微湖青即兴 - 微湖青即兴的直播间
-https://baheyi.pages.dev/huya/31444165
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199535643785-1199535643785-5324763877915754496-2399071411026-10057-A-0-1/20261211041610.jpg?sign=Vpwck/J3mUq85z8gVDGxGYu/F19hPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc3MCZ0PTE3OTY5MzM3NzAmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NTM1NjQzNzg1LTExOTk1MzU2NDM3ODUtNTMyNDc2Mzg3NzkxNTc1NDQ5Ni0yMzk5MDcxNDExMDI2LTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNjEwLmpwZw==" group-title="虎牙直播",QG-啊黎 - 虎牙直播
-https://baheyi.pages.dev/huya/24602812
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199668136229-1199668136229-5893814591862865920-2399336395914-10057-A-0-1/20261211041616.jpg" group-title="虎牙直播",京梦-小宝贝 - 虎牙直播
-https://baheyi.pages.dev/huya/31394957
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199606677475-1199606677475-5629851253379956736-2399213478406-10057-A-0-1-imgplus/20261211041610.jpg" group-title="虎牙直播",职业球员肖国栋 - 直播 2026斯诺克单局限时赛
-https://baheyi.pages.dev/huya/210147
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1030/87/8be2a4bbe845c358387c2b0c3ef718_1663_1789209782.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:157841", 鲤娱-图图 - 虎牙直播
-https://baheyi.pages.dev/huya/157841
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1363944727-1363944727-5858097996016648192-2728012910-10057-A-0-1/20261211041609.jpg?sign=7Exz6Yx7+bov7uiyFpOcRa7+csFhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc2OSZ0PTE3OTY5MzM3Njkmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMzYzOTQ0NzI3LTEzNjM5NDQ3MjctNTg1ODA5Nzk5NjAxNjY0ODE5Mi0yNzI4MDEyOTEwLTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNjA5LmpwZw==" group-title="虎牙直播",阿米° - 虎牙直播
-https://baheyi.pages.dev/huya/145915
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/340433073-340433073-1462148915011780608-680989602-10057-A-0-1-imgplus/20261211041613.jpg" group-title="虎牙直播",王Sir - 虎牙直播
-https://baheyi.pages.dev/huya/427081
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/72161809-72161809-309932609675198464-144447074-10057-A-0-1/20261211041606.jpg" group-title="虎牙直播",BOSS-小黑枪 - 虎牙直播
-https://baheyi.pages.dev/huya/413830
-#EXTINF:-1 tvg-logo="https://hs-live-cover.msstatic.com/huyalive/1199658954196-1199658954196-5854378060417073152-2399318031848-10057-A-0-1/20261211041612_2530.jpg?auth_key=1796933773-1-0-f1461cdf41b46bcd728b4d79dba7c5e5" group-title="虎牙直播",大朴观影 - 虎牙直播
-https://baheyi.pages.dev/huya/31007237
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/1199666883352-1199666883352-5888433526121955328-2399333890160-10057-A-0-1-imgplus/20261211041607.jpg" group-title="虎牙直播",雯雯斯诺克解说 - 虎牙直播
-https://baheyi.pages.dev/huya/31348506
-#EXTINF:-1 tvg-logo="https://anchorpost.msstatic.com/cdnimage/anchorpost/1093/e1/dcb9d0c58986dca183f3c3ab42ef14_1663_1688763242.jpg?spformat=png,webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:27296990", 满创-阿松【Rise】 - 虎牙直播
-https://baheyi.pages.dev/huya/27296990
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199662006984-1199662006984-5867489685038694400-2399324137424-10057-A-0-1/20261211041610.jpg?sign=DLmfn3rUUdODTKjU/rwCyJ62IZFhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc3MSZ0PTE3OTY5MzM3NzEmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NjYyMDA2OTg0LTExOTk2NjIwMDY5ODQtNTg2NzQ4OTY4NTAzODY5NDQwMC0yMzk5MzI0MTM3NDI0LTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNjEwLmpwZw==" group-title="虎牙直播",高能-心心 - 虎牙直播
-https://baheyi.pages.dev/huya/159326
-#EXTINF:-1 tvg-logo="http://live-cover.msstatic.com/huyalive/60187397-60187397-258502901746368512-120498250-10057-A-0-1/20261211041603.jpg" group-title="虎牙直播",MAX-哈比 - 虎牙直播
-https://baheyi.pages.dev/huya/881522
-#EXTINF:-1 tvg-logo="https://hs-live-cover.msstatic.com/huyalive/1594911203-1594911203-6850091456909017088-3189945862-10057-A-0-1/20261211041603_10563.jpg?auth_key=1796933764-1-0-764951fb5c3b24343f44799925252da2" group-title="虎牙直播",AG-1222 - 虎牙直播
-https://baheyi.pages.dev/huya/113639
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1239543151749-1239543151749-11135005514369335296-2479086426954-10057-A-0-1/20261211041604.jpg?sign=KpJGHpmiCeQd2mS8VnzUemwTjulhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc2NCZ0PTE3OTY5MzM3NjQmcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMjM5NTQzMTUxNzQ5LTEyMzk1NDMxNTE3NDktMTExMzUwMDU1MTQzNjkzMzUyOTYtMjQ3OTA4NjQyNjk1NC0xMDA1Ny1BLTAtMS8yMDI2MTIxMTA0MTYwNC5qcGc=" group-title="虎牙直播",精彩小雨幕 - 国语版柯南，点到哪集看哪集
-https://baheyi.pages.dev/huya/30080148
-#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199638237541-1199638237541-5765400704709558272-2399276598538-10057-A-0-1/20261211041602.jpg?sign=OAunO2T2/lmkdLdQMX7rojH3H0xhPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMjQ4NTc2MiZ0PTE3OTY5MzM3NjImcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NjM4MjM3NTQxLTExOTk2MzgyMzc1NDEtNTc2NTQwMDcwNDcwOTU1ODI3Mi0yMzk5Mjc2NTk4NTM4LTEwMDU3LUEtMC0xLzIwMjYxMjExMDQxNjAyLmpwZw==" group-title="虎牙直播",赖立星snooker - 虎牙直播
-https://baheyi.pages.dev/huya/31433246
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/71415_src_0413.avif/dy1" group-title="斗鱼直播",寅子 - 20点30直播。。。 71415
-https://baheyi.pages.dev/douyu/71415
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/793400_src_0413.avif/dy1" group-title="斗鱼直播",DL丶拖米 - 名师指导！~~！！
-https://baheyi.pages.dev/douyu/793400
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/04/39905665033c7cd7aaad360412ce5d59.jpg/dy1" group-title="斗鱼直播",轰轰仔 - 轰轰：757团播 day5
-https://baheyi.pages.dev/douyu/6925114
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/04/0ccf30af4005f09c3b02fe9b78cbe0d3.jpg/dy1" group-title="斗鱼直播",757户外 - 非常757女团 S11 龙门-灵脉重聚~
-https://baheyi.pages.dev/douyu/757122
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/06/7fe9acd824fec79e3f0c80faf840ccdf.jpg/dy1" group-title="斗鱼直播",名流兄弟【南波家族】 - 斗鱼群英杯冲分！
-https://baheyi.pages.dev/douyu/98697
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/138243_src_0413.avif/dy1" group-title="斗鱼直播",洞主丨歌神洞庭湖 - 欢乐时光已经开始了！
-https://baheyi.pages.dev/douyu/138243
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/11/20/8727119_20261120180900.jpg/dy1" group-title="斗鱼直播",地下城与勇士手游官方 - DNFU嘉年华直播盛典，玩点新动作！
-https://baheyi.pages.dev/douyu/8727119
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2024/09/03/9119044_20240903234144_small.jpg/dy1" group-title="斗鱼直播",i妍霏 - 总有些惊奇的际遇 88998
-https://baheyi.pages.dev/douyu/9119044
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/24422_src_0413.avif/dy1" group-title="斗鱼直播",pigff - PUBG全新版本现已开启，
-https://baheyi.pages.dev/douyu/24422
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2026/12/10/be23875ff80c24e0fffe65918eded956.png/dy1" group-title="斗鱼直播",邦Sa - 挑战吃10鸡！鸡王之王就是我！
-https://baheyi.pages.dev/douyu/5720533
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/12/03/9263298_20261203011526.jpg/dy1" group-title="斗鱼直播",若若跑的贼快 - 和平集市热卖中
-https://baheyi.pages.dev/douyu/9263298
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/11/29/1769784_20261129233521.jpg/dy1" group-title="斗鱼直播",尤优Baby - 哎呀 哥哥我要晕倒啦~
-https://baheyi.pages.dev/douyu/1769784
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2026/10/17/3054148ebdb97af372f20fd0d841e3e7.png/dy1" group-title="斗鱼直播",二呆啾 - 你可能需要我~
-https://baheyi.pages.dev/douyu/5092355
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/10040721_src_0413.avif/dy1" group-title="斗鱼直播",鹿小鸣l - 龙人练习生巅峰赛冲冲冲 10040721
-https://baheyi.pages.dev/douyu/10040721
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/5324055_src_0413.avif/dy1" group-title="斗鱼直播",疯奶丶大硕 - 噩梦太脆了 比赛无奈取消
-https://baheyi.pages.dev/douyu/5324055
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/07/a0678ca2f2cb1b7e15da64e34e1912c9.jpg/dy1" group-title="斗鱼直播",墨衣moyi - 大家晚上好啊 8834570
-https://baheyi.pages.dev/douyu/8834570
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2023/12/20/6629668_20231220094437_small.jpg/dy1" group-title="斗鱼直播",蒙宝M - 念念不忘必有回响~ ~
-https://baheyi.pages.dev/douyu/6629668
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/09/09/8393255_20260909002530_small.jpg/dy1" group-title="斗鱼直播",Lin菠萝 - 浙江03新主播直播第3天
-https://baheyi.pages.dev/douyu/8393255
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/30/72bb3ccdaee34614cb36167dba1bcaad.png/dy1" group-title="斗鱼直播",冷少icon - 沉浸式备战宝可梦
-https://baheyi.pages.dev/douyu/8682569
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/04/ec6c65fe4db022a8948a95006454f615.jpg/dy1" group-title="斗鱼直播",阿涛皎月Carry - 月神杯叶族长出征！！！
-https://baheyi.pages.dev/douyu/6560603
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/07/8a05586f423ea132111ea040308950ff.jpg/dy1" group-title="斗鱼直播",衣锦夜行 - 名师辅导课day4教真东西的小孩无敌
-https://baheyi.pages.dev/douyu/48699
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/04/26/2165978_20260426100320_small.jpg/dy1" group-title="斗鱼直播",刘喵喵喵丶 - 天上风人间雨 77666
-https://baheyi.pages.dev/douyu/2165978
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2022/09/23/1663902011-632d213b48b63.jpeg/dy1" group-title="斗鱼直播",爱约一青花瓷 - 进入领取肤白貌美女友
-https://baheyi.pages.dev/douyu/171
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/20/ff8f2e3b9b3fe3b1ec2377726a24e4a6.jpg/dy1" group-title="斗鱼直播",靓旭 - 状态有点不太行哈！
-https://baheyi.pages.dev/douyu/1165924
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/7201257_src_0413.avif/dy1" group-title="斗鱼直播",光阴大人 - 【新驴酱】大乱斗比赛练习中
-https://baheyi.pages.dev/douyu/7201257
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/03/28/6681257_20260328025509_small.jpg/dy1" group-title="斗鱼直播",念儿o - 你会不会突然的出现12346
-https://baheyi.pages.dev/douyu/6681257
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/03/3ea804b23856b2450d4a4677c96fe2cb.jpg/dy1" group-title="斗鱼直播",梨落秋溪 - 梨落：热补丁上线，新版本冲分
-https://baheyi.pages.dev/douyu/594019
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/3014399_src_0413.avif/dy1" group-title="斗鱼直播",甄知棒 - 全新S2赛季，一起搞科研
-https://baheyi.pages.dev/douyu/3014399
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/5526219_src_0413.avif/dy1" group-title="斗鱼直播",南波儿大魔王丶 - 王者冲第一！打工第一天！
-https://baheyi.pages.dev/douyu/5526219
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/12/05/8819763_20261205223357_small.jpg/dy1" group-title="斗鱼直播",抱走小菜宝 - 蹲一个好运.........
-https://baheyi.pages.dev/douyu/8819763
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/07/21/7843479_20260721235619_small.jpg/dy1" group-title="斗鱼直播",唱歌的玩玩子 - 挑战30天不断播之第9天
-https://baheyi.pages.dev/douyu/7843479
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/317422_src_0413.avif/dy1" group-title="斗鱼直播",驴酱的冯雨大王 - 冯雨：你好你好你好
-https://baheyi.pages.dev/douyu/317422
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/4520630_src_0413.avif/dy1" group-title="斗鱼直播",A妹A妹 - 新人主播 10011
-https://baheyi.pages.dev/douyu/4520630
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2026/11/10/d523f7ff9127fbc9178806676e89036b_big.png/dy1" group-title="斗鱼直播",向晚清 - 你在的话 我会觉得我无敌
-https://baheyi.pages.dev/douyu/8940675
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/11/02/12872759_20261102172304_small.jpg/dy1" group-title="斗鱼直播",金金- - 不能一直看，越看越有感觉
-https://baheyi.pages.dev/douyu/12872759
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/7571257_src_0413.avif/dy1" group-title="斗鱼直播",兔子璐璐 - 麻辣辣辣辣 7571257
-https://baheyi.pages.dev/douyu/7571257
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/30/7433c84859c4caac46dcd3509601ad87.png/dy1" group-title="斗鱼直播",叫我老陈就好了 - 来这里开心就好！！！！！
-https://baheyi.pages.dev/douyu/74960
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2023/11/23/309763_20231123183233.jpg/dy1" group-title="斗鱼直播",恰饭丶DZZ - 新赛季开冲目标第一
-https://baheyi.pages.dev/douyu/309763
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/04/15/11980448_20260415003558_small.jpg/dy1" group-title="斗鱼直播",i羔杨 - 福往者福来
-https://baheyi.pages.dev/douyu/11980448
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/06/22/12858508_20260622165315_small.jpg/dy1" group-title="斗鱼直播",洛妍Alano - 你好呀 又见面啦
-https://baheyi.pages.dev/douyu/12858508
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/07/12c60eb4a50590f8297eba1e6e3ef332.jpg/dy1" group-title="斗鱼直播",wtybill - 今天平衡补丁实装
-https://baheyi.pages.dev/douyu/57321
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/08/08/4365727_20260808211331.jpg/dy1" group-title="斗鱼直播",迷人的大魔猪 - 感谢阿玛给我的一切 阿玛睡个好觉
-https://baheyi.pages.dev/douyu/4365727
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2024/10/14/a033182e8ef160701aed0eda264c9125.png/dy1" group-title="斗鱼直播",仙凡哥哥丶 - 细致讲解~速来~直播中！
-https://baheyi.pages.dev/douyu/787579
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/07/16/10799022_20260716122903.jpg/dy1" group-title="斗鱼直播",卡司一星梦阁1 - 愿好运如春风常驻，轻抚岁月，温柔你每段路
-https://baheyi.pages.dev/douyu/10799022
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/11/11/6524108_20261111050717_small.jpg/dy1" group-title="斗鱼直播",Present欣 - 想赚点房租电费
-https://baheyi.pages.dev/douyu/6524108
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/20/ff55c57f29478ed2a991b932797cfb1a.jpg/dy1" group-title="斗鱼直播",斗鱼吃鸡赛事 - 【PGC全球总决赛】总决赛11号直播
-https://baheyi.pages.dev/douyu/100
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/04/146442bca3338c85e5b59ce80fc922d6.jpg/dy1" group-title="斗鱼直播",24k纯小鹿 - 【非常757】小鹿
-https://baheyi.pages.dev/douyu/12906933
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/2207607_src_0413.avif/dy1" group-title="斗鱼直播",骚易丶 - 开心每一天...
-https://baheyi.pages.dev/douyu/2207607
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2022/07/22/7892580_20220722202048.jpg/dy1" group-title="斗鱼直播",YAQ一再遇佳人 - 初次相见，恰似久别重逢！
-https://baheyi.pages.dev/douyu/7892580
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2023/12/22/457200_20231222205339_small.jpg/dy1" group-title="斗鱼直播",尖尖同学Zzz - 唱歌小姐姐~福往者福来 爱出者爱返~
-https://baheyi.pages.dev/douyu/457200
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/226037_src_0413.avif/dy1" group-title="斗鱼直播",MQ丶蜘蛛馍 - 蜘蛛馍：野区教学每晚12点直播 不见不散
-https://baheyi.pages.dev/douyu/226037
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/18/2f4c5a85b29c371abd5ee77bbbe284ee.jpg/dy1" group-title="斗鱼直播",丸子头的文哥哥 - 我要上王者！ 3305122
-https://baheyi.pages.dev/douyu/3305122
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/30/5f9ae04f9bc652e8a9ce2bbba9e7ea30.png/dy1" group-title="斗鱼直播",三酒OuO - 风吹哪页读哪页。
-https://baheyi.pages.dev/douyu/2421040
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/09/11/12738438_20260911012432_small.jpg/dy1" group-title="斗鱼直播",菲菲Baby、 - 我打捞到电鳗发电机了
-https://baheyi.pages.dev/douyu/12738438
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/20/ff8f2e3b9b3fe3b1ec2377726a24e4a6.jpg/dy1" group-title="斗鱼直播",刷白 - 每日乱杀秀
-https://baheyi.pages.dev/douyu/474669
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/160504_src_0413.avif/dy1" group-title="斗鱼直播",菜刀三国杀 - 四个新武将！搞起！
-https://baheyi.pages.dev/douyu/160504
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/01/19/6e7fa381246d2b17edeb8f45022824b7.jpg/dy1" group-title="斗鱼直播",八卦象棋大师 - 2026年二代闭关锁☞布局开战。
-https://baheyi.pages.dev/douyu/851040
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/09/16/12845634_20260916025616_small.jpg/dy1" group-title="斗鱼直播",林晓晓Ya - 我比世界更需要被拯救
-https://baheyi.pages.dev/douyu/12845634
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/02/12/12405960_20260212223413.jpg/dy1" group-title="斗鱼直播",鱼玥一初遇 - 这里好运常在！！！
-https://baheyi.pages.dev/douyu/12405960
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/3487376_src_0413.avif/dy1" group-title="斗鱼直播",Drop辛巴 - 航天丢包之神
-https://baheyi.pages.dev/douyu/3487376
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/20/ff8f2e3b9b3fe3b1ec2377726a24e4a6.jpg/dy1" group-title="斗鱼直播",娜北北 - 斗牌❤新赛季冲冲冲
-https://baheyi.pages.dev/douyu/8241554
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/01/e28dfd53e831504e99032d2ab4c52ad7.jpg/dy1" group-title="斗鱼直播",可可昕ohh - 新皮肤购买入口
-https://baheyi.pages.dev/douyu/9252212
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2026/09/11/728dcc19e3d3af4419646bb573b967f8.png/dy1" group-title="斗鱼直播",官派丨两情相悦 - 【斗鱼官方】24小时派单二厅
-https://baheyi.pages.dev/douyu/8514651
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2022/01/15/a1b1899989631e22bcb6a47437330338_big.png/dy1" group-title="斗鱼直播",啊啊啊卜 - 听我碎碎念，陪我岁岁年年 。❤️
-https://baheyi.pages.dev/douyu/2336424
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/7672810_src_0413.avif/dy1" group-title="斗鱼直播",雨晨in - 国服野射双区有位缺号打
-https://baheyi.pages.dev/douyu/7672810
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/921393_src_0413.avif/dy1" group-title="斗鱼直播",爱吃鱼的石原 - OB一下游戏之夜！！！
-https://baheyi.pages.dev/douyu/921393
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/01/e28dfd53e831504e99032d2ab4c52ad7.jpg/dy1" group-title="斗鱼直播",耿枫QUQ - 和平集市购买入口
-https://baheyi.pages.dev/douyu/7573365
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2025/03/11/717613_20250311034021_small.jpg/dy1" group-title="斗鱼直播",石小蓉 - 人间水蜜桃会唱歌♫白银双倍丨江苏主包
-https://baheyi.pages.dev/douyu/717613
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/06/15/7208773_20260615133819_small.jpg/dy1" group-title="斗鱼直播",小童酱酱 - 大魔猪生日快乐，秘哥天天开心
-https://baheyi.pages.dev/douyu/7208773
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/52_src_0413.avif/dy1" group-title="斗鱼直播",火星包 - 继续峡谷冲王者！全力冲
-https://baheyi.pages.dev/douyu/52
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/479079_src_0413.avif/dy1" group-title="斗鱼直播",龙四爷攻略组 - 最近无事，挑战66天影之刃零一周目！
-https://baheyi.pages.dev/douyu/479079
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2025/05/10/cec2872c36f4c1a87fb028f0491300b1.png/dy1" group-title="斗鱼直播",中年人拳师七号 - 大橘野性阵容 开发、点菜
-https://baheyi.pages.dev/douyu/1476712
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2025/07/19/6464361_20250719163425_small.jpg/dy1" group-title="斗鱼直播",悦mmm - 可以为这个主播凑凑保级吗❤~
-https://baheyi.pages.dev/douyu/6464361
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/09/07/1417930_20260907232039_small.jpg/dy1" group-title="斗鱼直播",冷风yys - 恭喜我慢慢哥荣升星耀
-https://baheyi.pages.dev/douyu/1417930
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/01/e28dfd53e831504e99032d2ab4c52ad7.jpg/dy1" group-title="斗鱼直播",一萌imu - 集市8折 入口
-https://baheyi.pages.dev/douyu/6503272
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/217331_src_0413.avif/dy1" group-title="斗鱼直播",尐表哥 - 吃口饭就来！
-https://baheyi.pages.dev/douyu/217331
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/19/dd8068ca75c5ae042b3c41da6d57773d.jpg/dy1" group-title="斗鱼直播",是初辞阿 - 部落满级联盟啥时候满级！
-https://baheyi.pages.dev/douyu/8893763
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/11/13/12913772_20261113140131_small.jpg/dy1" group-title="斗鱼直播",豆宝V - 拒绝坏男人从我做起~~
-https://baheyi.pages.dev/douyu/12913772
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/10216093_src_0413.avif/dy1" group-title="斗鱼直播",小角色ovo - 玩象棋冲王者！！！！
-https://baheyi.pages.dev/douyu/10216093
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/5976822_src_0413.avif/dy1" group-title="斗鱼直播",廖洋OvO - 玩的愉快看的开心
-https://baheyi.pages.dev/douyu/5976822
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/07/12c60eb4a50590f8297eba1e6e3ef332.jpg/dy1" group-title="斗鱼直播",姜神丶 - 今天魔兽开荒新副本！直播间周一休息！
-https://baheyi.pages.dev/douyu/212396
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/10/28/12600471_20261028035738_small.jpg/dy1" group-title="斗鱼直播",娜姐纳大福 - 19号生日哦，这次幸福该到我了吧~~~~
-https://baheyi.pages.dev/douyu/12600471
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/11/05/12305996_20261105045720_small.jpg/dy1" group-title="斗鱼直播",芝麻糊糊- - 我的靠山在哪里
-https://baheyi.pages.dev/douyu/12305996
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/01/e28dfd53e831504e99032d2ab4c52ad7.jpg/dy1" group-title="斗鱼直播",肥肥超猛的 - 和平集市八折，秒到
-https://baheyi.pages.dev/douyu/6113303
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/8302_src_0413.avif/dy1" group-title="斗鱼直播",祈风1v9 - 祈风：新版VN超神攻略！
-https://baheyi.pages.dev/douyu/8302
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/01/e28dfd53e831504e99032d2ab4c52ad7.jpg/dy1" group-title="斗鱼直播",罩流痞 - 小雪人毛衣 购买入口
-https://baheyi.pages.dev/douyu/7920402
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2024/12/07/b25c3340a940991c86d4132935d18ab3_big.png/dy1" group-title="斗鱼直播",小烊没烦恼 - 广东 170 有感觉吗~
-https://baheyi.pages.dev/douyu/9856063
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/11076833_src_0413.avif/dy1" group-title="斗鱼直播",鱼宝降临 - 萍若安好，便是晴天！
-https://baheyi.pages.dev/douyu/11076833
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/9756096_src_0413.avif/dy1" group-title="斗鱼直播",YTG丶落幕 - 万象棋s2上线
-https://baheyi.pages.dev/douyu/9756096
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2026/09/29/ee119171f91ae5e29695c8b4291eadde.png/dy1" group-title="斗鱼直播",武神59 - 你好 我是技播！！！！！！！！
-https://baheyi.pages.dev/douyu/5168755
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2026/10/13/96e4564c36d9fec7e4eb5ee028d8f537_big.png/dy1" group-title="斗鱼直播",白柒柒、 - 榜一大哥跑了，快来
-https://baheyi.pages.dev/douyu/12889858
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/04/c0dfce35ef7089a3fb5c42180460981e.jpg/dy1" group-title="斗鱼直播",松籽呀 - 非常757女团：陪伴每一天
-https://baheyi.pages.dev/douyu/11752233
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/1222615_src_0413.avif/dy1" group-title="斗鱼直播",Zy丶腰子 - 开心三角洲 快乐摸大红.
-https://baheyi.pages.dev/douyu/1222615
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/23/7f01fee9134478403997aee0b78c8c34.jpg/dy1" group-title="斗鱼直播",和平精英官方赛事 - 重播|和平精英全球总决赛复活赛Day2
-https://baheyi.pages.dev/douyu/999
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/6264482_src_0413.avif/dy1" group-title="斗鱼直播",九妹笑笑 - 天南地北笑笑最美
-https://baheyi.pages.dev/douyu/6264482
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2025/04/30/12339275_20250430043625_small.jpg/dy1" group-title="斗鱼直播",早安酱Au - 越努力越心酸 12339275
-https://baheyi.pages.dev/douyu/12339275
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/812130_src_0413.avif/dy1" group-title="斗鱼直播",恐惧之鸦牛牛 - 周五0点午夜开荒
-https://baheyi.pages.dev/douyu/812130
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/30/f372e3a9fddf0cf61b8934b824138cac.jpg/dy1" group-title="斗鱼直播",DOTA2赛事直播 - 【纯净流】 宝可梦S8 DAY7 重播
-https://baheyi.pages.dev/douyu/30
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/80887_src_0413.avif/dy1" group-title="斗鱼直播",DMC葡萄鹏 - 无限PVP部落Mars开荒 12/13
-https://baheyi.pages.dev/douyu/80887
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2025/09/13/7263285_20250913052934_small.jpg/dy1" group-title="斗鱼直播",钱蒙蒙MM - 午夜永美在线~~
-https://baheyi.pages.dev/douyu/7263285
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2025/12/06/8698172_20251206010850_small.jpg/dy1" group-title="斗鱼直播",小艺Sea - 永远相信美好会发生
-https://baheyi.pages.dev/douyu/8698172
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/30/5d791f0727621c43b5cf004f38abfd30.png/dy1" group-title="斗鱼直播",塔莉娅QAQ - 社恐文静内向的小女生
-https://baheyi.pages.dev/douyu/6770423
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/259676_src_0413.avif/dy1" group-title="斗鱼直播",神机小诸葛 - 《军棋》最牛讲棋.最强点阵！
-https://baheyi.pages.dev/douyu/259676
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2026/09/11/3277dc57a67f78d8ad0deb80b699340f.png/dy1" group-title="斗鱼直播",官派丨一见钟情 - 【斗鱼官方】24小时派单一厅
-https://baheyi.pages.dev/douyu/3828157
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/11/17/12911079_20261117150557_small.jpg/dy1" group-title="斗鱼直播",李知予i - 少爷，夫人开播了。
-https://baheyi.pages.dev/douyu/12911079
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2026/07/27/a784c20808a929753d4ce6624399fc00.png/dy1" group-title="斗鱼直播",九命貓神 - logo号带粉/帮打/扶贫/上分
-https://baheyi.pages.dev/douyu/7246932
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/108780_src_0413.avif/dy1" group-title="斗鱼直播",兮饭锐雯 - 海斗小王子来咯
-https://baheyi.pages.dev/douyu/108780
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2026/12/02/b08067baeccd81a19a8f95cce7fc9b18_big.png/dy1" group-title="斗鱼直播",金在熙l - 重生 老天给我36滴 我在斗鱼做主播
-https://baheyi.pages.dev/douyu/12919880
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/12/03/7692379_20261203001009.jpg/dy1" group-title="斗鱼直播",美艳小妈w - 不孝顺，，。。mm
-https://baheyi.pages.dev/douyu/7692379
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/221869_src_0413.avif/dy1" group-title="斗鱼直播",小儿郎丶丶 - 梦幻西游手游！221869~
-https://baheyi.pages.dev/douyu/221869
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/4269625_src_0413.avif/dy1" group-title="斗鱼直播",PlayboiSnake - 战士T团本视角
-https://baheyi.pages.dev/douyu/4269625
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/5842461_src_0413.avif/dy1" group-title="斗鱼直播",sysyu - sy：野排体验人心险恶
-https://baheyi.pages.dev/douyu/5842461
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/01/01/12182131_20260101161919.jpg/dy1" group-title="斗鱼直播",轻娱丶梦屿花栖 - 轻娱82厅：要努力多少次才能遇见你～
-https://baheyi.pages.dev/douyu/12182131
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2021/10/25/6d654476f182c8aa3ff7e40ab5655aa4_big.png/dy1" group-title="斗鱼直播",晴iiiiiiiiiiiiiiii - 新主播第一天 9936474
-https://baheyi.pages.dev/douyu/9936474
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/01/e28dfd53e831504e99032d2ab4c52ad7.jpg/dy1" group-title="斗鱼直播",软萌宁宝 - 和平集市精英手册小店
-https://baheyi.pages.dev/douyu/5717917
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/07/07/48261_20260707124927.jpg/dy1" group-title="斗鱼直播",陌小陌 - 鼻炎犯了，话少
-https://baheyi.pages.dev/douyu/48261
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/08/12/77da6e2006cbfe2bac74c58d92f3008d.jpg/dy1" group-title="斗鱼直播",帽子戏法Chess - 夺命象棋飞刀王，刁钻绝情手段
-https://baheyi.pages.dev/douyu/4487219
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2025/11/25/8853345_20251125221537.jpg/dy1" group-title="斗鱼直播",轻娱丶八百烟娇 - 轻娱8厅  晚晚要出风暴龙王！
-https://baheyi.pages.dev/douyu/8853345
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/07/8ee60f0fbc97da9e1e5b3e5f589ddc62.png/dy1" group-title="斗鱼直播",可爱的星星美女 - 无敌小星今天上大师了吗
-https://baheyi.pages.dev/douyu/11064369
-#EXTINF:-1 tvg-logo="https://rpic.douyucdn.cn/asrpic/261211/12831366_src_0414.avif/dy1" group-title="斗鱼直播",非常互娱奉先 - 【非常互娱】暴力瞄准帅哥直播.
-https://baheyi.pages.dev/douyu/12831366
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/fbd4da70cb6bb6ec64bf447ba2d034bf.jpg" group-title="酷狗直播",金老板owo - 金老板owo
-https://baheyi.pages.dev/kugou/50547434
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/138b49eac8a44c3c69f43fbbc6676d28.jpg" group-title="酷狗直播",钱响响 - 钱响响
-https://baheyi.pages.dev/kugou/3197156
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0028a8c1b63337e316e43bbe3a4a3f00.jpg" group-title="酷狗直播",魅语baby - 魅语baby
-https://baheyi.pages.dev/kugou/1243750
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0ae6bf8569c6386edc48b7bbd063c882.jpg" group-title="酷狗直播",LC温凉 - LC温凉
-https://baheyi.pages.dev/kugou/51205646
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/73359b815f107f8caa35e9aaeda4c882.jpg" group-title="酷狗直播",DS雪梨 - DS雪梨
-https://baheyi.pages.dev/kugou/50718148
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b3ef68cea32af5e881aa4a6b1fae7900.jpg" group-title="酷狗直播",修锦宁1688888 - 修锦宁1688888
-https://baheyi.pages.dev/kugou/4347832
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/45e83cb89f62fb34c86f89b24b60f481.jpg" group-title="酷狗直播",小葵稳稳 - 小葵稳稳
-https://baheyi.pages.dev/kugou/51097585
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/86396f793daee50d738d33fa70af33c9.jpg" group-title="酷狗直播",兔子软绵绵 - 兔子软绵绵
-https://baheyi.pages.dev/kugou/5793836
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9e6f0d0c803a687e8ebe1c9f0ee418f1.jpg" group-title="酷狗直播",李夜熙 - 李夜熙
-https://baheyi.pages.dev/kugou/3060401
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/68c393226a25e07c3c457958d815f073.jpg" group-title="酷狗直播",刘敖阳 - 刘敖阳
-https://baheyi.pages.dev/kugou/5235318
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0fdafea5e44699ae1b84a9b7776fb85e.jpg" group-title="酷狗直播",熊大88888888 - 熊大88888888
-https://baheyi.pages.dev/kugou/3051202
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bf25f40fd9906be895ed1bd2c20a93e0.jpg" group-title="酷狗直播",玥猫子 - 玥猫子
-https://baheyi.pages.dev/kugou/5439731
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bdc0c93788de5ed129fd94e8aebee9ed.jpg" group-title="酷狗直播",软软nn - 软软nn
-https://baheyi.pages.dev/kugou/51096958
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/4d72ad560d5be6418155ea8b3a5f467b.jpg" group-title="酷狗直播",御慕纯 - 御慕纯
-https://baheyi.pages.dev/kugou/6732079
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/02ab333dc61df59cb2d7a7554cba64c1.jpg" group-title="酷狗直播",新人小汐a - 新人小汐a
-https://baheyi.pages.dev/kugou/51208572
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b1aab1561860fdc1ff7acb9b424bfd2e.jpg" group-title="酷狗直播",茶茶不喝茶o - 茶茶不喝茶o
-https://baheyi.pages.dev/kugou/50797686
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a4b2e41879964f808822d4b74c4433b1.jpg" group-title="酷狗直播",DF可乐加冰 - DF可乐加冰
-https://baheyi.pages.dev/kugou/50951310
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/90968f3b13a2261155750cb47d93e7cb.jpg" group-title="酷狗直播",宁沐古筝 - 宁沐古筝
-https://baheyi.pages.dev/kugou/51090169
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/87d30ec5b9f40a4d7212b0adf001f141.jpg" group-title="酷狗直播",Gg蔓蔓12月7生日 - Gg蔓蔓12月7生日
-https://baheyi.pages.dev/kugou/50820218
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/db10eeafd6a53cc43c2f61ebe3eba202.jpg" group-title="酷狗直播",歌手森梓涵 - 歌手森梓涵
-https://baheyi.pages.dev/kugou/3424565
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7577d964a91cacaf09eaa0e6c7043159.jpg" group-title="酷狗直播",May戰雲 - May戰雲
-https://baheyi.pages.dev/kugou/50940879
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/cf996666dbdb0fbbcda3f87c1f574b84.jpg" group-title="酷狗直播",崽崽HH - 崽崽HH
-https://baheyi.pages.dev/kugou/51205453
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/41cadc032b9adaa057da88794a452d1b.jpg" group-title="酷狗直播",歌手甜椒椒儿 - 歌手甜椒椒儿
-https://baheyi.pages.dev/kugou/2813768
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5e7d95e554b0c74df6db7ea12743cdaf.jpg" group-title="酷狗直播",By白梦汐 - By白梦汐
-https://baheyi.pages.dev/kugou/50359367
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5c8a878171b957e1a41bdec4d9acf430.jpg" group-title="酷狗直播",软软甜吖 - 软软甜吖
-https://baheyi.pages.dev/kugou/7129896
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/cea0e5a9337ca6b35fe1ad438bf6dc66.jpg" group-title="酷狗直播",Xc许慕妍 - Xc许慕妍
-https://baheyi.pages.dev/kugou/50795987
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2b920650751c82676adf4ec7a11d11c5.jpg" group-title="酷狗直播",天9129 - 天9129
-https://baheyi.pages.dev/kugou/51207465
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/16abeb1dd94ac0f432305c8664090594.jpg" group-title="酷狗直播",陆知夏x - 陆知夏x
-https://baheyi.pages.dev/kugou/50930694
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bd838208fbe8a3994c75e3070d6cf5f0.jpg" group-title="酷狗直播",一颗桃子 - 一颗桃子
-https://baheyi.pages.dev/kugou/3431063
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f1d0a65b80462127d44d667fca033eaa.jpg" group-title="酷狗直播",顾楠栀zz - 顾楠栀zz
-https://baheyi.pages.dev/kugou/51205413
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ba168803e373d63fcf83952254e69f7a.jpg" group-title="酷狗直播",雪莉7777 - 雪莉7777
-https://baheyi.pages.dev/kugou/51073168
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7f43bca25ce72e5390566d56bc42ef08.jpg" group-title="酷狗直播",珠珠521125 - 珠珠521125
-https://baheyi.pages.dev/kugou/51098676
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9dbb848f5233bb25bca083a3181b87f3.jpg" group-title="酷狗直播",三玖x - 三玖x
-https://baheyi.pages.dev/kugou/51204952
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/93ac87f96b83632a753beaa9abb18bec.jpg" group-title="酷狗直播",仙剑6小诗瑶 - 仙剑6小诗瑶
-https://baheyi.pages.dev/kugou/6015814
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bb172252816f4055e7803591b0d91ab6.jpg" group-title="酷狗直播",小妮子ms - 小妮子ms
-https://baheyi.pages.dev/kugou/50896415
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/af0cd929bdfc3dd65221937c7a603b57.jpg" group-title="酷狗直播",仙剑6桃桃 - 仙剑6桃桃
-https://baheyi.pages.dev/kugou/5782051
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2896729fd84b0405814a38c74942dc9d.jpg" group-title="酷狗直播",AI岁岁 - AI岁岁
-https://baheyi.pages.dev/kugou/50961920
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9546d7aede84784373db98c0a4344e16.jpg" group-title="酷狗直播",XN跳跳不皮 - XN跳跳不皮
-https://baheyi.pages.dev/kugou/51038252
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a9dfbe532a2e67d49e8b302cba7555d6.jpg" group-title="酷狗直播",是夏末呀 - 是夏末呀
-https://baheyi.pages.dev/kugou/6183971
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8476769c6f1c9e21130ef301122a4720.jpg" group-title="酷狗直播",微微n - 微微n
-https://baheyi.pages.dev/kugou/5894208
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/58d91f507ce744bd3af3a9020c44b646.jpg" group-title="酷狗直播",颜以末h - 颜以末h
-https://baheyi.pages.dev/kugou/51068608
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0c2c283787d90190a02703d2f5f6ba13.jpg" group-title="酷狗直播",益达很nice - 益达很nice
-https://baheyi.pages.dev/kugou/3812048
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/91da082cf4709615e57e16fc280a9737.jpg" group-title="酷狗直播",豫见佳陌i - 豫见佳陌i
-https://baheyi.pages.dev/kugou/5980403
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/6cf0f81c01729234732b32aa234a01a8.jpg" group-title="酷狗直播",唇儿 - 唇儿
-https://baheyi.pages.dev/kugou/1032041
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ec5ce8a66e76b4f7da6187decbeb1d28.jpg" group-title="酷狗直播",XN馨月 - XN馨月
-https://baheyi.pages.dev/kugou/6978180
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/eedc9646b643efcc3ceafc6fb0e9132d.jpg" group-title="酷狗直播",DS奈思YOIO - DS奈思YOIO
-https://baheyi.pages.dev/kugou/50969189
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8c1e57e0cb445cdc146e76c640f2f7ed.jpg" group-title="酷狗直播",路卡 - 路卡
-https://baheyi.pages.dev/kugou/1256095
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/223fafc782b0861b30e78fef61de5d94.jpg" group-title="酷狗直播",蓝莓耶果酱 - 蓝莓耶果酱
-https://baheyi.pages.dev/kugou/51098925
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5ecab87283889cbf9886ad12f4aeb8d0.jpg" group-title="酷狗直播",仙剑6小四月 - 仙剑6小四月
-https://baheyi.pages.dev/kugou/5136957
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a4c636b29473d35781a7cbc863d60e36.jpg" group-title="酷狗直播",景川爱吃饭 - 景川爱吃饭
-https://baheyi.pages.dev/kugou/51086542
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0676364a899853d45c26b8a3bf9fb469.jpg" group-title="酷狗直播",新人沐颜 - 新人沐颜
-https://baheyi.pages.dev/kugou/51089039
-#EXTINF:-1 tvg-logo="https://yimage.laifeng.com/image/77E1D83D7F3D4BB6A3616077649BD8FA?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9417822", 池鱼呀 - 池鱼呀
-https://baheyi.pages.dev/laifeng/9417822
-#EXTINF:-1 tvg-logo="https://yimage.laifeng.com/image/DB967F62B88D4DDDA695C230C79B9FE8?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9418800", 暴走sss - 暴走sss
-https://baheyi.pages.dev/laifeng/9418800
-#EXTINF:-1 tvg-logo="https://yimage.laifeng.com/image/E62F4CA6DE284B0AAC0656DBE5629C20?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8164713", 暖☆暖 - 暖☆暖
-https://baheyi.pages.dev/laifeng/8164713
-#EXTINF:-1 tvg-logo="https://image.laifeng.com/0A0200006579CCDBFE567EFB1BE4FC16?x-oss-process=null/format,png" group-title="来疯直播",png" group-title="来疯直播" tvg-id="laifeng:8161394", 熙儿从心开始 - 熙儿从心开始
-https://baheyi.pages.dev/laifeng/8161394
-#EXTINF:-1 tvg-logo="https://yimage.laifeng.com/image/10BDF7F5D9424AB4A19B54ACECF34FC7?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9414436", ᵀᴼᴾ知恩 - ᵀᴼᴾ知恩
-https://baheyi.pages.dev/laifeng/9414436
-#EXTINF:-1 tvg-logo="https://yimage.laifeng.com/image/D549316BC39243CE9C424E5144D645EE?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9415407", C贺百万周年 - C贺百万周年
-https://baheyi.pages.dev/laifeng/9415407
-#EXTINF:-1 tvg-logo="https://emyfs.bs2cdn.yy.com/coverCutMgr/14bb03df7ab701a91a4d23860b675b4f.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",燃舞蹈-123 - 燃舞蹈993
-http://nas.jqcykj.com:88/yy?id=22490906
-#EXTINF:-1 tvg-logo="https://emyfs.bs2cdn.yy.com/individuationCover/1o4a5K73NgYhefxFv4dVrw.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",李大鑫迷 - Dz-李大鑫 迷宝
-http://nas.jqcykj.com:88/yy?id=22058325
-#EXTINF:-1 tvg-logo="https://emyfs.bs2cdn.yy.com/individuationCover/42g97pZPqlwcAxNM2ZqbGt.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",舞王妃 - 没大哥放心看
-http://nas.jqcykj.com:88/yy?id=1383543185
-#EXTINF:-1 tvg-logo="//emyfs.bs2cdn.yy.com/anchorCover/507zkvCcgVXqLHozHRHaN7.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",Yx小嫣然 - 燃舞蹈小嫣然
-http://nas.jqcykj.com:88/yy?id=57497997
-#EXTINF:-1 tvg-logo="//emyfs.bs2cdn.yy.com/individuationCover/3517zaSv1Vo4uheeyr4Jjn.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",1860小胖碗 - 会点高难度动作~
-http://nas.jqcykj.com:88/yy?id=1382700801
-#EXTINF:-1 tvg-logo="//emyfs.bs2cdn.yy.com/individuationCover/1P8bZ8KIJNj3idkCHQAFB0.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",忆星沐小妖 - 这女滴身材真好
-http://nas.jqcykj.com:88/yy?id=68269527
-#EXTINF:-1 tvg-logo="https://emyfs.bs2cdn.yy.com/individuationCover/1Zx3hRcJTVuq2oJ9RcsN5S.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",梦宝吖 - 在你附近50米
-http://nas.jqcykj.com:88/yy?id=1383543072
-#EXTINF:-1 tvg-logo="//emyfs.bs2cdn.yy.com/offlineIndividuationCover/3sI2yaMSVciaSI7BrbYM1S.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",江苏锦夏 - 江苏锦夏
-http://nas.jqcykj.com:88/yy?id=1352781642
-#EXTINF:-1 tvg-logo="https://emyfs.bs2cdn.yy.com/individuationCover/2mlDTFmP5Wt0eigv7fXfIX.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",燃舞蹈菲菲 - 门没锁进来吧
-http://nas.jqcykj.com:88/yy?id=1383542794
-#EXTINF:-1 tvg-logo="https://emyfs.bs2cdn.yy.com/individuationCover/3ZD6Y24B6EYZ1DXw1mgkJ2.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",燃舞蹈-冰淇淋（幸运冰） - 热舞冰~等你来
-http://nas.jqcykj.com:88/yy?id=1382766469
-#EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/4254deb9b9d94a03b15834b207b71923.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",EMI小华妃 - 千娇百媚小华妃
-http://nas.jqcykj.com:88/yy?id=1455550031
-#EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/88532efd2aec4d859a37edae91197683.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",创艺乔乔呀 - 哥哥 妹妹太想进步了
-http://nas.jqcykj.com:88/yy?id=1453915435
-#EXTINF:-1 tvg-logo="//emyfs.bs2cdn.yy.com/offlineIndividuationCover/5AOxLtrYsR8SGTp97GOa28.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",睿廷夏夏 - 睿廷夏夏
-http://nas.jqcykj.com:88/yy?id=1131903
-#EXTINF:-1 tvg-logo="//emyfs.bs2cdn.yy.com/offlineIndividuationCover/VF4c4B5LxETqXbWM0TdR7.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",湖南草莓 - 这主播没大哥
-http://nas.jqcykj.com:88/yy?id=38858458
-#EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/02281fcc0ab646278f5b1dbfd033da39.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",创艺江西丽 - 爱笑的女孩运气一定不会差
-http://nas.jqcykj.com:88/yy?id=1346211743
-#EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/4a25cd53b0f34565b7f4d364afc19a6f.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",金沐沐 - 成熟女大~
-http://nas.jqcykj.com:88/yy?id=1383544223
-#EXTINF:-1 tvg-logo="//emyfs.bs2cdn.yy.com/offlineIndividuationCover/s8VPdadrlqCrEg9o1J8ED.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",山东林思思 - 会为我停留吗
-http://nas.jqcykj.com:88/yy?id=1356383101
-#EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/5c02cee444b041ab960856916012f1d2.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",天晓瓶饱饱 - 性感热舞小瓶子
-http://nas.jqcykj.com:88/yy?id=25456582
-#EXTINF:-1 tvg-logo="https://mobilelivephoto.bs2dl.yy.com/group16/M00/8421caf8749e44d78fae2e462c633b21.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",曦苒（锦鲤附体） - 来个心软的神吧
-http://nas.jqcykj.com:88/yy?id=1459293444
-#EXTINF:-1 tvg-logo="https://emyfs.bs2cdn.yy.com/individuationCover/6gpkZfQalVWus4TXV26MXC.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",小莫Mo - 不喜欢无能的男人
-http://nas.jqcykj.com:88/yy?id=1383543231
-#EXTINF:-1 tvg-logo="https://emyfs.bs2cdn.yy.com/individuationCover/2HSp7wYTMv4XSwMevOr875.jpg?imageview/4/0/w/400/h/500/q/80" group-title="YY直播",梵小汐 - 真实不做作
-http://nas.jqcykj.com:88/yy?id=1414766596
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_kaicenat-320x180.jpg" group-title="Twitch直播",KaiCenat - 🍿WATCHING EVERY MARVEL MOVIE ON STREAM: Captain America: Civil War (2016)🍿
-https://baheyi.pages.dev/twitch/kaicenat
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_zackrawrr-320x180.jpg" group-title="Twitch直播",zackrawrr - [DROPS ON] UNBANNED GAME AWARDS FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247
-https://baheyi.pages.dev/twitch/zackrawrr
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_eliasn97-320x180.jpg" group-title="Twitch直播",eliasn97 - Among Us mit dem Squad 🔥 Geburtstags Stream 🎉  | !iconleague !lyora !eligella !gaming !uncut  !clips
-https://baheyi.pages.dev/twitch/eliasn97
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_hasanabi-320x180.jpg" group-title="Twitch直播",HasanAbi - 🗽NYC🗽ISRL KNESSET VOTE ON NEW GOVT🗽NYC DSA TELETHON RALLY LATER🗽DIVIDED GOVT UNITES ON CONT IRAN WAR🗽
-https://baheyi.pages.dev/twitch/hasanabi
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_redbull-320x180.jpg" group-title="Twitch直播",RedBull - LOUD vs SEN - Group Stage - Day 1 | Red Bull Home Ground 2026
-https://baheyi.pages.dev/twitch/redbull
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_tumblurr-320x180.jpg" group-title="Twitch直播",Tumblurr - 🤬+18↕️TORNEO SOPRA E SOTTO↕️🏆💔TENTATIVO FINALE 😰GAME AWARDS 1:30 REACTIONS 💣💥REACTIONS💣💥
-https://baheyi.pages.dev/twitch/tumblurr
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_xaryu-320x180.jpg" group-title="Twitch直播",Xaryu - !DROPS  BARROW DEEPS/HYJAL 100% BLIND VIEWER PUG | !ANNOUNCEMENT !addons !guild !talents
-https://baheyi.pages.dev/twitch/xaryu
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_jynxzi-320x180.jpg" group-title="Twitch直播",Jynxzi - [709/730] ⚽️ FUTBOL -> KRILLION -> CHESS -> JYNXZI ESPORTS MATCH DAY @ 7:30 PM ET 🔴
-https://baheyi.pages.dev/twitch/jynxzi
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_dota2_paragon_ru-320x180.jpg" group-title="Twitch直播",dota2_paragon_ru - Natus Vincere [1:1] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne
-https://baheyi.pages.dev/twitch/dota2_paragon_ru
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_ramzes-320x180.jpg" group-title="Twitch直播",ramzes - Natus Vincere [1:1] Team Liquid | DreamLeague S30: Playoffs | bo3 | \w @vtunedota @icebergdoto !tg !win !ggsel
-https://baheyi.pages.dev/twitch/ramzes
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_gronkh-320x180.jpg" group-title="Twitch直播",GRONKH - Heute Game Awards & Deutsches Indie Showcase React mit @PhunkRoyal! ⭐ !shop !holy !spotify !vod !pc
-https://baheyi.pages.dev/twitch/gronkh
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_baitybait-320x180.jpg" group-title="Twitch直播",BaityBait - SEÑORES  GAME AWARDS 2026 CON JOSEJU
-https://baheyi.pages.dev/twitch/baitybait
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_trymacs-320x180.jpg" group-title="Twitch直播",Trymacs - 6.000€ Fusion Strike Special Opening! | [Werbung] !blue !shop !dolly | !ESN !Wolt !Nobomi !Prepmymeal !Loco
-https://baheyi.pages.dev/twitch/trymacs
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_sasavot-320x180.jpg" group-title="Twitch直播",sasavot - ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ
-https://baheyi.pages.dev/twitch/sasavot
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg" group-title="Twitch直播",加藤純一うん〇ちゃん - ROB RUNちょっとやって寝る
-https://baheyi.pages.dev/twitch/kato_junichi0817
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_thebausffs-320x180.jpg" group-title="Twitch直播",Thebausffs - Defending vs agents
-https://baheyi.pages.dev/twitch/thebausffs
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_elxokas-320x180.jpg" group-title="Twitch直播",elxokas - ☘️VOLVEMOS A HYJAL☘️RAID COMPLETA  ESTA VEZ SÍ☘️LUEGO VEMOS LOS GAME AWARDS☘️LEVEA CON EL !JOURNEY  GRATIS O CON CÓDIGO "ELXOKAS"☘️
-https://baheyi.pages.dev/twitch/elxokas
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_noway4u_sir-320x180.jpg" group-title="Twitch直播",NoWay4u_Sir - SEA REISE DES GRAUENS - KEINE ZEIT UND ELDENRING
-https://baheyi.pages.dev/twitch/noway4u_sir
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_realkatieb-320x180.jpg" group-title="Twitch直播",RealKatieB - QSMP EVENT!!!!!!! !socials
-https://baheyi.pages.dev/twitch/realkatieb
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_peereira7-320x180.jpg" group-title="Twitch直播",Peereira7 - 🟥EL MEJOR STREAMER🟥ACABANDO EL AÑO🟥ROCKET LEAGUE🟥DOBLE TORNEO🟥SUZY SAYS🟥SHORT STREAM🟥IS COMING...🟥OUTLAST 2 MAÑANA🟥TERRORBACK🟥SHOW
-https://baheyi.pages.dev/twitch/peereira7
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_esl_dota2-320x180.jpg" group-title="Twitch直播",ESL_DOTA2 - LIVE: Natus Vincere vs. Team Liquid - Dreamleague S30 - Upper Bracket
-https://baheyi.pages.dev/twitch/esl_dota2
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_mastu-320x180.jpg" group-title="Twitch直播",Mastu - CLUB PRO RP - JOUR FINAL - Avec Hctuan  Zafeel  Raffale !
-https://baheyi.pages.dev/twitch/mastu
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_jltomy-320x180.jpg" group-title="Twitch直播",JLTomy - [SUBATHON MIAMI] 3ème cours de chant w/ Beth ! | !holy !free !sharkninja !submiami !subathon
-https://baheyi.pages.dev/twitch/jltomy
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_kamet0-320x180.jpg" group-title="Twitch直播",Kamet0 - ECHAUFFEMENT SOLOQ AVANT LE RUSH D'UNE VIE J-1  (!prime) (!match)
-https://baheyi.pages.dev/twitch/kamet0
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_krokoboss-320x180.jpg" group-title="Twitch直播",krokoboss - jobs not finished | !rival !prep !apex !wechselpilot ᵂᴱᴿᴮᵁᴺᴳ
-https://baheyi.pages.dev/twitch/krokoboss
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_5opka-320x180.jpg" group-title="Twitch直播",5opka - ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг
-https://baheyi.pages.dev/twitch/5opka
-#EXTINF:-1 tvg-logo="https://static-cdn.jtvnw.net/previews-ttv/live_user_chess-320x180.jpg" group-title="Twitch直播",Chess - Press Conference: SINDAROV IS THE NEW WORLD CHAMPION!! Salesforce FIDE World Championship 2026 Game 13
-https://baheyi.pages.dev/twitch/chess
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/539d18898aa70f027dbbd9ecfd0f3dda~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=de83f5c7&x-expires=1797102000&x-signature=GXdJZoFAEnfeEYgXbpuAm1FaxfI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",Cali Baby - TikTok直播
-https://pull-f5-tt01.fcdn.eu.tiktokcdn.com/stage/stream-3579354194358567856_hd.flv?expire=1798143417&sign=2cab9e6952c45d5bf62d0b0a3fd7b95a
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/475ca079056549ac21dd111bfe528f58~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=394dfb5a&x-expires=1797105600&x-signature=ZhTs2GyCYE43hFdYUqwt0bnJVsM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",Queentoosexy - LIVE
-https://pull-f5-tt02.fcdn.eu.tiktokcdn.com/stage/stream-3867585015442310082_hd.flv?expire=1798143417&sign=c00ad77cf403cd354da571b3f190098b
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/ef2b491679dd3519bdc72ad45a4e8d3f~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=8f8eba87&x-expires=1797105600&x-signature=3zXgNsM7GAIWUC89GbXcDpaJuCo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",HHA Decoratiosbyjenni - TikTok直播
-https://pull-f5-tt01.fcdn.eu.tiktokcdn.com/stage/stream-3579354604796117936_hd.flv?expire=1798143417&sign=5e5390d2e74e8a1664b92cab7fffb858
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/cb16bf75f0ad32c6c7974e79c03acba1~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=a89e3a80&x-expires=1797105600&x-signature=O3SbJut8tzaYHWx%2BUlq7HrkK5E0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",Fat PaPa - TikTok直播
-https://pull-f5-tt02.fcdn.eu.tiktokcdn.com/stage/stream-3579354321462494128_hd.flv?expire=1798143417&sign=e67e1c5df43acadb7ba8949166ccd716
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/5c5d6bae8b2e08e786c8f194c0bbcf55~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=044a6fc2&x-expires=1797102000&x-signature=d4lUP9QkiwaL%2FEKVo6TuWivPCd8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",Genesis💛🌈 - TikTok直播
-https://pull-f5-tt01.fcdn.eu.tiktokcdn.com/stage/stream-3579354544397616048_hd.flv?expire=1798143417&sign=38ad3053b0802765b3da69c1fc68d5f0
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/b1ae8ee9378949c89578db0bbf0409a3~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=aff99bf7&x-expires=1797102000&x-signature=8l8EPkaSoJZ%2BB0lIWbUjjX7TSs0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",Patrice scorpion backup 🦂🦂🦂 - TikTok直播
-https://pull-f5-tt02.fcdn.eu.tiktokcdn.com/stage/stream-3867584593058857922_hd.flv?expire=1798143417&sign=08e414645bdb8cb2e03e27c21fb208a4
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/a279106d8f5678261969c096673da92b~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=b14e6517&x-expires=1797102000&x-signature=L1due%2FLEA%2FjJefLpLcVpcqcqFRw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",🎀la niña zore🎀 - TikTok直播
-https://pull-f5-tt01.fcdn.eu.tiktokcdn.com/stage/stream-3579354592514933680_hd.flv?expire=1798143417&sign=d62e4c2d72e763af214b22602e8c183f
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/9a1028b1fce53749f74bd89662e4cb7b~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=e6e90644&x-expires=1797102000&x-signature=nM8M3Ruoz80wv%2FJWGhNpW7uUIO8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",Dj🎧la romantica🎱 - Escucha bukis con migo
-https://pull-f5-tt01.fcdn.eu.tiktokcdn.com/stage/stream-3579354364680864688_hd.flv?expire=1798143417&sign=efe803b355763f1b8b6e14ffea4fc757
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/38ecbaef1407fe2fac129b7cf37ca0df~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=ed906109&x-expires=1797102000&x-signature=biI0k0OnPtKp1FQu0PgYTUpEPIE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",Ticktoklawyer Backup - TikTok直播
-https://pull-f5-tt02.fcdn.eu.tiktokcdn.com/stage/stream-3867584494475150274_hd.flv?expire=1798143417&sign=bc5a701c6c9984646a368e1aa5cf94ec
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/ac7368d715c822d7bff3868a2eaa26c4~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=2dd1b532&x-expires=1797102000&x-signature=MedlaRkGDb6A2Mx%2FW4Z4eexqJtY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",Red Bull Gaming - Day 1 | Red Bull Home Ground
-https://pull-flv-f77-tt04.tiktokcdn-eu.com/game/stream-1273511096229561677_hd.flv?expire=1798143417&sign=fddf581ae905007e38041cf027e0a702
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/1bb5b3af4ccb185aeb67c46829f01957~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=583cf1cf&x-expires=1797102000&x-signature=0UQSNgdEVDEl0%2BMaVP5Li9oQlCg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",Sidi Esdaaat - TikTok直播
-https://pull-q5-sg01.fcdn.eu.tiktokcdn.com/stage/stream-1561741773373440043_hd.flv?expire=1798143417&sign=3dbfa660b8cf0662c4e8218b2b0d207f
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/d7ac474efcf389728911a1e9de5cea5e~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=4d1eb44c&x-expires=1797105600&x-signature=dVH7bm6Q1PrDCxTi5Kq00itw4UU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",Officially Fatima - TikTok直播
-https://pull-f5-tt02.fcdn.eu.tiktokcdn.com/stage/stream-3867585011683165122_hd.flv?expire=1798143417&sign=b50a554140e11f35be723ab3c5b0a614
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/b5d54ca15906b1374a649a7712ebd00b~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=900419d5&x-expires=1797105600&x-signature=6R8hoU6idhhcZAretOCfRDbe4Rs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",veryill - NO ONE CAN STOP ME!
-https://pull-flv-l77-tt02.tiktokcdn-eu.com/game/stream-3867584897801520167_hd.flv?expire=1798143417&sign=9b951f516e56980bbc7916297e1a2572
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/1131e63cca5a40d9fd42bf15686a6d1a~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=c2c622c2&x-expires=1797105600&x-signature=HJc0ZXmwHQeO38fAl9cdbkWmrMs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",Oso🇭🇳🇲🇽🇸🇻🖤🐻🍏 - TikTok直播
-https://pull-f5-tt01.fcdn.eu.tiktokcdn.com/stage/stream-3579354671300740016_hd.flv?expire=1798143417&sign=a41f548463e70b0b989444bf3f3f199f
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/b4791ad38328afc986787d086fb71542~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=32950ba9&x-expires=1797105600&x-signature=hSEyUBQ3YVLCUaj%2FQlpfeR8PQh8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",🐺krista_hddart🦆 - Come on it 👋
-https://pull-f5-tt02.fcdn.eu.tiktokcdn.com/stage/stream-3867584700432516034_hd.flv?expire=1798143417&sign=fe043a3cb25b357e4990438705ed6502
-#EXTINF:-1 tvg-logo="https://p19-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/aefcc35b7c4198371ac012d9a9438be7~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=2233f4fd&x-expires=1797102000&x-signature=3indE%2F8pPVZb%2F70Zof5Mb%2FLlHV8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",One money boss - TikTok直播
-https://pull-w5-sg01.fcdn.eu.tiktokcdn.com/stage/stream-2138202631648313390_hd.flv?expire=1798143417&sign=4d38234849e6276e1f078340a303d4e1
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/f57245c47848c7afd71f45c59fe3e84c~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=1b3d4e4a&x-expires=1797102000&x-signature=wSe0e4EqVONYaANiGXblL%2Ff9OIc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",amaritheboot - Chemo week in hospital
-https://pull-f5-tt01.fcdn.eu.tiktokcdn.com/stage/stream-3579354466688172976_hd.flv?expire=1798143417&sign=31dd6d6d30c94f90122f0318842f4215
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/33b9b198b360e807bbd5e5998f46d3c2~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=fe118db5&x-expires=1797102000&x-signature=2MZiEQL6Q6LSG3kF1kMzmSeADn4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",God is good 303 Parfums - TikTok直播
-https://pull-flv-l77-tt01.tiktokcdn-eu.com/stage/stream-3579354587415184399_hd.flv?expire=1798143417&sign=61e4002764cf1e8b2e374cd2a3c06cd5
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/4eba5ea310096b024959681902814eb0~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=4ca6a319&x-expires=1797102000&x-signature=dnBZSi1uVle2daNdQAP3luiwATs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",Sin Cadenas - TikTok直播
-https://pull-f5-tt02.fcdn.eu.tiktokcdn.com/stage/stream-3867584878473380802_hd.flv?expire=1798143417&sign=c851082722de0371071771322e83b3e6
-#EXTINF:-1 tvg-logo="https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/4c4acdf5b46c992f48ac1c6c073da1cb~tplv-tiktokx-cropcenter:100:100.webp?dr=10399&refresh_token=12cf03ea&x-expires=1797105600&x-signature=Pj07lltk4VhWRTRHsrQZfvkA2kk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=no1a" group-title="TikTok直播",☾･ﾟleah__coco⋆｡ﾟ - TikTok直播
-https://pull-f5-tt01.fcdn.eu.tiktokcdn.com/stage/stream-3579354208519848880_hd.flv?expire=1798143417&sign=d327c31925b28dc8fa39d7228892f917
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f96bb22cdad391337c9f1a8585b07dcc.png" group-title="欧篮联",欧篮联 巴黎 vs 皇家马德里 - 直播49
-https://hello.ooo0ooo.top/live/3926689.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f96bb22cdad391337c9f1a8585b07dcc.png" group-title="欧篮联",欧篮联 巴黎 vs 皇家马德里 - 原声30
-https://pul-tenm.gkykp.com/live/sd-2-3926689.m3u8?txSecret=4d1cfda8dd3670ad73d9d012f6b3a17e&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ca224b11d94be0f26e2043aa8584db09.png" group-title="欧篮联",欧篮联 特拉维夫夏普尔 vs 里昂维勒班 - 直播45
-https://hello.ooo0ooo.top/live/3926703.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ca224b11d94be0f26e2043aa8584db09.png" group-title="欧篮联",欧篮联 特拉维夫夏普尔 vs 里昂维勒班 - 原声4
-https://pul-tenm.gkykp.com/live/sd-2-3926703.m3u8?txSecret=38dd69acecd44f8bdff1b950b49c2078&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/a3819bb7ddd5edc47416d1efb5539fd3.png" group-title="欧篮联",欧篮联 瓦伦西亚 vs 贝尔格莱德红星 - 直播47
-https://hello.ooo0ooo.top/live/3926673.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/a3819bb7ddd5edc47416d1efb5539fd3.png" group-title="欧篮联",欧篮联 瓦伦西亚 vs 贝尔格莱德红星 - 原声29
-https://pul-tenm.gkykp.com/live/sd-2-3926673.m3u8?txSecret=001d8d418065fcaef41a2b5b20e6f507&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3187dc73fc0b4ff182f270b1d268c9cb.png" group-title="欧篮联",欧篮联 米兰奥林匹亚 vs 拜仁慕尼黑 - 直播48
-https://hello.ooo0ooo.top/live/3926840.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/3187dc73fc0b4ff182f270b1d268c9cb.png" group-title="欧篮联",欧篮联 米兰奥林匹亚 vs 拜仁慕尼黑 - 原声28
-https://pul-tenm.gkykp.com/live/sd-2-3926840.m3u8?txSecret=843406fed6899f7558cac473d52b02ff&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/4fda9a77bc9c4d8c97d68f792dbb95d1.png" group-title="欧联杯",欧联杯 AC米兰 vs 桑德兰 - 直播33
-https://hello.ooo0ooo.top/live/4630497.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/4fda9a77bc9c4d8c97d68f792dbb95d1.png" group-title="欧联杯",欧联杯 AC米兰 vs 桑德兰 - 原声32
-https://pul-tenm.gkykp.com/live/hd-en-1-4630497.m3u8?txSecret=49880bba85023de62570aebe37e9e85d&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/932f872b378d4c9280f2f898b8c42905.png" group-title="欧联杯",欧联杯 伯恩茅斯 vs 比尔森 - 直播9
-https://hello.ooo0ooo.top/live/4630525.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/932f872b378d4c9280f2f898b8c42905.png" group-title="欧联杯",欧联杯 伯恩茅斯 vs 比尔森 - 原声35
-https://pul-tenm.gkykp.com/live/hd-en-1-4630525.m3u8?txSecret=6ccf4b708f250cb0abdbc76d9a4df467&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/dde60194018144009e079fc9c0af9090.png" group-title="欧联杯",欧联杯 勒沃库森 vs 贝西克塔斯 - 直播32
-https://hello.ooo0ooo.top/live/4630513.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/dde60194018144009e079fc9c0af9090.png" group-title="欧联杯",欧联杯 勒沃库森 vs 贝西克塔斯 - 原声33
-https://pul-tenm.gkykp.com/live/hd-en-1-4630513.m3u8?txSecret=442a64e20d776a03698bcdb4536eb161&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/c7b9623315a04acbbb4666f4b6518845.png" group-title="欧联杯",欧联杯 本菲卡 vs OFI克里特 - 直播39
-https://hello.ooo0ooo.top/live/4630518.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/c7b9623315a04acbbb4666f4b6518845.png" group-title="欧联杯",欧联杯 本菲卡 vs OFI克里特 - 原声34
-https://pul-tenm.gkykp.com/live/hd-en-1-4630518.m3u8?txSecret=0265a6b8ab484824578f1fd4eb94b84c&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/d49ab93fbac0f4602293bac98b94d9c0.png" group-title="欧联杯",欧联杯 波兹南莱赫 vs 费伦茨瓦罗斯 - 直播38
-https://hello.ooo0ooo.top/live/4630577.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/d49ab93fbac0f4602293bac98b94d9c0.png" group-title="欧联杯",欧联杯 波兹南莱赫 vs 费伦茨瓦罗斯 - 原声36
-https://pul-tenm.gkykp.com/live/hd-en-1-4630577.m3u8?txSecret=d43b6ec07201e472e826142fe9d9ada1&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/7a53e6d23881468e94c000bc6db40c3a.png" group-title="欧联杯",欧联杯 皇家社会 vs 托伦斯 - 直播35
-https://hello.ooo0ooo.top/live/4630644.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/7a53e6d23881468e94c000bc6db40c3a.png" group-title="欧联杯",欧联杯 皇家社会 vs 托伦斯 - 原声39
-https://pul-tenm.gkykp.com/live/hd-en-1-4630644.m3u8?txSecret=af5de63b647a22be88eb74c0e6044a15&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/8dbd61602ca445f0b51ab75962031d4a.png" group-title="欧联杯",欧联杯 索非亚列夫斯基 vs 利勒斯特伦 - 直播37
-https://hello.ooo0ooo.top/live/4630580.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/8dbd61602ca445f0b51ab75962031d4a.png" group-title="欧联杯",欧联杯 索非亚列夫斯基 vs 利勒斯特伦 - 原声37
-https://pul-tenm.gkykp.com/live/hd-en-1-4630580.m3u8?txSecret=5b76dc727db7b7fa919aef82090d6969&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/4e07d3ac5c7d1f02fba7fa4c14c8ee76.png" group-title="欧联杯",欧联杯 萨尔茨堡红牛 vs 布拉格斯巴达 - 直播34
-https://hello.ooo0ooo.top/live/4630656.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/4e07d3ac5c7d1f02fba7fa4c14c8ee76.png" group-title="欧联杯",欧联杯 萨尔茨堡红牛 vs 布拉格斯巴达 - 原声40
-https://pul-tenm.gkykp.com/live/hd-en-1-4630656.m3u8?txSecret=d074ba611cc30166be1241ff60579df9&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/aa3497ccbc2348199cbfcf3c9f9d9dec.png" group-title="欧联杯",欧联杯 里昂 vs 圣吉罗斯 - 直播36
-https://hello.ooo0ooo.top/live/4630591.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/aa3497ccbc2348199cbfcf3c9f9d9dec.png" group-title="欧联杯",欧联杯 里昂 vs 圣吉罗斯 - 原声38
-https://pul-tenm.gkykp.com/live/hd-en-1-4630591.m3u8?txSecret=0d4a5e21fd612a18544b65fa5caac5fd&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/5099192a1226b54aa2ce2a430edf9af9.png" group-title="欧足联",欧足联 哈伊杜克 vs 北西兰 - 直播10
-https://hello.ooo0ooo.top/live/4630491.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/5099192a1226b54aa2ce2a430edf9af9.png" group-title="欧足联",欧足联 哈伊杜克 vs 北西兰 - 原声41
-https://pul-tenm.gkykp.com/live/hd-en-1-4630491.m3u8?txSecret=208ad3606d1ad645c3506d25e60f3dfe&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/eaf06359f42dcf69c7ac660731511239.png" group-title="欧足联",欧足联 哈茨 vs 巴尼亚卢卡战士 - 直播30
-https://hello.ooo0ooo.top/live/4630719.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/eaf06359f42dcf69c7ac660731511239.png" group-title="欧足联",欧足联 哈茨 vs 巴尼亚卢卡战士 - 原声47
-https://pul-tenm.gkykp.com/live/hd-en-1-4630719.m3u8?txSecret=344cb96d0a7afe25f18778cfbcdc3d07&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/d4f6838e12860d6a2965457859657006.png" group-title="欧足联",欧足联 图恩 vs 根特 - 直播29
-https://hello.ooo0ooo.top/live/4630707.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/d4f6838e12860d6a2965457859657006.png" group-title="欧足联",欧足联 图恩 vs 根特 - 原声46
-https://pul-tenm.gkykp.com/live/hd-en-1-4630707.m3u8?txSecret=a0554e46d190b9966e1e6880ccbbd2a5&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/cd4b9f1063c75c9d151ccd545aed740c.png" group-title="欧足联",欧足联 圣图尔登 vs 阿贾克斯 - 直播11
-https://hello.ooo0ooo.top/live/4630602.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/caa1464dfa3740d8e7ba32959576cb66.png" group-title="欧足联",欧足联 埃格纳蒂亚 vs 考诺萨基列斯 - 直播31
-https://hello.ooo0ooo.top/live/4630749.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/caa1464dfa3740d8e7ba32959576cb66.png" group-title="欧足联",欧足联 埃格纳蒂亚 vs 考诺萨基列斯 - 原声48
-https://pul-tenm.gkykp.com/live/hd-en-1-4630749.m3u8?txSecret=a41833022b4a2d11dc0085fc671f980f&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/a0da10be11be5910b71c5ca79af53350.png" group-title="欧足联",欧足联 奥胡斯 vs 特温特 - 直播28
-https://hello.ooo0ooo.top/live/4630700.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/a0da10be11be5910b71c5ca79af53350.png" group-title="欧足联",欧足联 奥胡斯 vs 特温特 - 原声45
-https://pul-tenm.gkykp.com/live/hd-en-1-4630700.m3u8?txSecret=d519a6b9e4255e1347d20610fe97aad3&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/29083e9b799845be80570fa263aa5be7.png" group-title="欧足联",欧足联 布莱顿 vs 摩纳哥 - 直播13
-https://hello.ooo0ooo.top/live/4630609.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/29083e9b799845be80570fa263aa5be7.png" group-title="欧足联",欧足联 布莱顿 vs 摩纳哥 - 原声43
-https://pul-tenm.gkykp.com/live/hd-en-1-4630609.m3u8?txSecret=ef6145471c5b692b7b9fceca30126f1a&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/0ffb7ffab7e1720c91427e75b4a50ace.png" group-title="欧足联",欧足联 米亚尔比 vs 帕福斯FC - 直播24
-https://hello.ooo0ooo.top/live/4630685.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/0ffb7ffab7e1720c91427e75b4a50ace.png" group-title="欧足联",欧足联 米亚尔比 vs 帕福斯FC - 原声44
-https://pul-tenm.gkykp.com/live/hd-en-1-4630685.m3u8?txSecret=e84138d6ad09459d0737381a9298cf60&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/37aec5cf94aa5fa74a012b5413d52d06.png" group-title="英甲",英甲 莱斯特城 vs 谢周三 - 原声31
-https://pul-tenm.gkykp.com/live/sd-1-4562596.m3u8?txSecret=a6148fcbbe96e0ec56deb508b79ecb5b&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/6162ac364afbbd81d48ee577b1105bd9.png" group-title="西篮甲",西篮甲 卢戈 vs 毕尔巴鄂 - 直播46
-https://hello.ooo0ooo.top/live/3932992.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/6162ac364afbbd81d48ee577b1105bd9.png" group-title="西篮甲",西篮甲 卢戈 vs 毕尔巴鄂 - 原声27
-https://pul-tenm.gkykp.com/live/sd-2-3932992.m3u8?txSecret=2a081248e06fd9d5d3a1fc3be39fb570&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e3a3ec04a37490b55dfea4d2c2157e0a.png" group-title="西篮甲",西篮甲 穆尔西亚 vs 马拉加 - 直播50
-https://hello.ooo0ooo.top/live/3932957.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e3a3ec04a37490b55dfea4d2c2157e0a.png" group-title="西篮甲",西篮甲 穆尔西亚 vs 马拉加 - 原声49
-https://pul-tenm.gkykp.com/live/sd-2-3932957.m3u8?txSecret=c27bae887835566417359b3fc2c42193&txTime=6B1C5989
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/448b88beb6cdaf0accf126b280b177d9.png" group-title="赛事回放",12-11 01:45 欧足联 布兰 vs 布拉加 (1-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2dabc4755001834831839211034/playlist_eof.m3u8?t=6b1b4dd0&us=664386dfb2&sign=d987cf56f8fe15fd44657d38fe472038
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/448b88beb6cdaf0accf126b280b177d9.png" group-title="赛事回放",12-11 01:45 欧足联 布兰 vs 布拉加 (1-0) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/83e2eb445001834831823915693/playlist_eof.m3u8?t=6b1b4dd0&us=664386dfb2&sign=a3de779f9a4f3381e741f26ecdc5c3ce
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/629b6f983d0ca3c33f2c4b50b3449314.png" group-title="赛事回放",12-11 01:45 欧足联 哥本哈根 vs 卢加诺 (1-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1715808d5001834831859993606/playlist_eof.m3u8?t=6b1b4dd0&us=664386dfb2&sign=121eda7db82baf5cb78b0a02bd1b60df
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/629b6f983d0ca3c33f2c4b50b3449314.png" group-title="赛事回放",12-11 01:45 欧足联 哥本哈根 vs 卢加诺 (1-1) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/35cb032e5001834831870748886/playlist_eof.m3u8?t=6b1b4dd0&us=664386dfb2&sign=2f952c16d32357a7da7ef255131c438e
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/b7413988c01bdaac56c8118536bdd073.png" group-title="赛事回放",12-11 01:45 欧足联 里加FC vs 亚特兰大 (1-6) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2a0ccf555001834831870234115/playlist_eof.m3u8?t=6b1b4dd0&us=664386dfb2&sign=a24f65e7395ea20f43b94328f07b5bf6
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/b7413988c01bdaac56c8118536bdd073.png" group-title="赛事回放",12-11 01:45 欧足联 里加FC vs 亚特兰大 (1-6) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/be58933f5001834831824136368/playlist_eof.m3u8?t=6b1b4dd0&us=664386dfb2&sign=39d7e2fee428967d913162b8ad48809f
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/ada3b68a2041492b93106bce7e5ee986.png" group-title="赛事回放",12-11 01:45 欧足联 弗赖堡 vs 帕纳辛纳科斯 (2-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/16cb7a6e5001834831859950686/playlist_eof.m3u8?t=6b1b4dd0&us=664386dfb2&sign=d293927c4dd253740ccd5bb308e93a93
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/ada3b68a2041492b93106bce7e5ee986.png" group-title="赛事回放",12-11 01:45 欧足联 弗赖堡 vs 帕纳辛纳科斯 (2-1) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4500d2ff5001834831860564606/playlist_eof.m3u8?t=6b1b4dd0&us=664386dfb2&sign=00e7ae5a84d8c0539711544e219ff0b1
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/9dc9c8f928d5cafdc90a747fe0439c2d.png" group-title="赛事回放",12-11 01:45 欧足联 特拉布宗 vs 亚布洛内茨 (2-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/33838ac05001834831870650709/playlist_eof.m3u8?t=6b1b4dd1&us=94aa268c29&sign=483739c62be2ae06bc8bab69e3a90181
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/9dc9c8f928d5cafdc90a747fe0439c2d.png" group-title="赛事回放",12-11 01:45 欧足联 特拉布宗 vs 亚布洛内茨 (2-0) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2c83fc385001834831870350254/playlist_eof.m3u8?t=6b1b4dd1&us=94aa268c29&sign=376e7cb1b480a13d59bd9fb3e4b48bb6
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/1fced0158de1169e9bc3209f4ab98e84.png" group-title="赛事回放",12-11 01:45 欧足联 库普斯 vs 索非亚中央陆军 (0-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/04e6b9435001834831788022954/playlist_eof.m3u8?t=6b1b4dd1&us=94aa268c29&sign=b5d4ea65d62fdb73580e261191d2b02d
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/1fced0158de1169e9bc3209f4ab98e84.png" group-title="赛事回放",12-11 01:45 欧足联 库普斯 vs 索非亚中央陆军 (0-1) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4beec5635001834831860855733/playlist_eof.m3u8?t=6b1b4dd1&us=94aa268c29&sign=6d6f806b22519d7609c319b9a37c9f62
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/46f7af864f494251bb2f5e916d22048a.png" group-title="赛事回放",12-11 01:45 欧足联 赫塔菲 vs 埃斯卡尔德斯国际 (4-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ef41dc805001834831838892400/playlist_eof.m3u8?t=6b1b4dd1&us=94aa268c29&sign=56080f2293ac6df87eef7a89a64050d4
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/46f7af864f494251bb2f5e916d22048a.png" group-title="赛事回放",12-11 01:45 欧足联 赫塔菲 vs 埃斯卡尔德斯国际 (4-1) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2cd149835001834831870399162/playlist_eof.m3u8?t=6b1b4dd1&us=94aa268c29&sign=6ee8faa675c5f217b1b6451380817c11
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/e80d49b16e8a1ea6b6d38643e1d429b0.png" group-title="赛事回放",12-11 01:45 欧足联 伊比利亚1999 vs 贝尔格莱德红星 (0-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/37d61b5a5001834831870805620/playlist_eof.m3u8?t=6b1b4dd1&us=94aa268c29&sign=549f83b6e2d923c490d1cc245e1bbc19
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/e80d49b16e8a1ea6b6d38643e1d429b0.png" group-title="赛事回放",12-11 01:45 欧足联 伊比利亚1999 vs 贝尔格莱德红星 (0-1) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e11643fe5001834831821581519/playlist_eof.m3u8?t=6b1b4dd1&us=94aa268c29&sign=3e43853c53514169ea8059a30146bbf7
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/d845beab75524154b179cfb4f70da4e5.png" group-title="赛事回放",12-11 01:45 欧联杯 雷恩 vs 萨格勒布迪纳摩 (2-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9ac5e0065001834831718526892/playlist_eof.m3u8?t=6b1b4f09&us=d971238516&sign=69d6dba4cbfc6890d44e538628d2d208
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/d845beab75524154b179cfb4f70da4e5.png" group-title="赛事回放",12-11 01:45 欧联杯 雷恩 vs 萨格勒布迪纳摩 (2-1) - 超清中文1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/81d487c25001834831823852871/playlist_eof.m3u8?t=6b1b4f09&us=d971238516&sign=5105170acb2999fb8f365ce3ef07c7b9
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/d845beab75524154b179cfb4f70da4e5.png" group-title="赛事回放",12-11 01:45 欧联杯 雷恩 vs 萨格勒布迪纳摩 (2-1) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fbeded695001834831869638047/playlist_eof.m3u8?t=6b1b4f09&us=d971238516&sign=f72d20cfa2030b3961d4d2c8f3c2ece8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/21fdafedb4eed8612da51c6c236b3d63.png" group-title="赛事回放",12-11 01:45 欧联杯 奥莫尼亚 vs 凯尔特人 (2-3) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/478bc1ec5001834831860693859/playlist_eof.m3u8?t=6b1b4f02&us=42c7207ad1&sign=873827a2e948c3e1c7392a71647042d6
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/21fdafedb4eed8612da51c6c236b3d63.png" group-title="赛事回放",12-11 01:45 欧联杯 奥莫尼亚 vs 凯尔特人 (2-3) - 超清中文1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2d9d0f7c5001834831839207612/playlist_eof.m3u8?t=6b1b4f02&us=42c7207ad1&sign=6ae55e29b55b3c3c7531ab5817b386e4
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/21fdafedb4eed8612da51c6c236b3d63.png" group-title="赛事回放",12-11 01:45 欧联杯 奥莫尼亚 vs 凯尔特人 (2-3) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4bfe02c25001834831860860079/playlist_eof.m3u8?t=6b1b4f02&us=42c7207ad1&sign=67b30eea0457aeb620773d1cf8a9b23e
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/bf38710e138f43618dac312e088195bd.png" group-title="赛事回放",12-11 01:45 欧联杯 马赛 vs 塞尔塔 (1-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2b4072765001834831822418133/playlist_eof.m3u8?t=6b1b4f02&us=42c7207ad1&sign=af837f4237294eda094321f0462316e5
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/bf38710e138f43618dac312e088195bd.png" group-title="赛事回放",12-11 01:45 欧联杯 马赛 vs 塞尔塔 (1-1) - 超清中文1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/010577dc5001834831869899669/playlist_eof.m3u8?t=6b1b4f02&us=42c7207ad1&sign=099c150a0bdb419db82aa962a2a890e1
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/bf38710e138f43618dac312e088195bd.png" group-title="赛事回放",12-11 01:45 欧联杯 马赛 vs 塞尔塔 (1-1) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/78b7cb645001834831823485673/playlist_eof.m3u8?t=6b1b4f02&us=42c7207ad1&sign=2d1c4b97dfce7292acf7d7102fd6aa32
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/b0fa01690e4a5c944c861b245b42d5b4.png" group-title="赛事回放",12-11 01:45 欧联杯 雅盖隆 vs 水晶宫 (2-2) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/04221fbc5001834831859150154/playlist_eof.m3u8?t=6b1b4f02&us=42c7207ad1&sign=d36ebfc3c8fd6bc11b18d218eca8d5e9
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/b0fa01690e4a5c944c861b245b42d5b4.png" group-title="赛事回放",12-11 01:45 欧联杯 雅盖隆 vs 水晶宫 (2-2) - 超清中文1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2bcce8fe5001834831822490654/playlist_eof.m3u8?t=6b1b4f02&us=42c7207ad1&sign=e33742c5c9db635602e49cc1d551c165
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/b0fa01690e4a5c944c861b245b42d5b4.png" group-title="赛事回放",12-11 01:45 欧联杯 雅盖隆 vs 水晶宫 (2-2) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/408de0045001834831860396527/playlist_eof.m3u8?t=6b1b4f02&us=42c7207ad1&sign=9e2e879be5f6ab40aad84dbde7399059
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/8ec7fbdf73ede9a83738f1382bcc1353.png" group-title="赛事回放",12-11 01:45 欧联杯 贝尔谢巴工人 vs 尤文 (1-5) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/005e1ec35001834831869801067/playlist_eof.m3u8?t=6b1b4f09&us=d971238516&sign=df512fd09bf6b8c2b464df2e3308385c
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/8ec7fbdf73ede9a83738f1382bcc1353.png" group-title="赛事回放",12-11 01:45 欧联杯 贝尔谢巴工人 vs 尤文 (1-5) - 超清中文1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/312e5efe5001834831870550690/playlist_eof.m3u8?t=6b1b4f09&us=d971238516&sign=4d42a28f0cbb5580009640eb24f8f93b
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/8ec7fbdf73ede9a83738f1382bcc1353.png" group-title="赛事回放",12-11 01:45 欧联杯 贝尔谢巴工人 vs 尤文 (1-5) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0d301ea15001834831859513732/playlist_eof.m3u8?t=6b1b4f09&us=d971238516&sign=b6185250cfeb3851d25b9f99fa94c06a
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/e52b745126bbb6bdddc90b91b44413ae.png" group-title="赛事回放",12-11 01:45 欧联杯 阿尔克马尔 vs 格拉茨风暴 (1-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/393478615001834831860047558/playlist_eof.m3u8?t=6b1b4dd2&us=eecb74f4a4&sign=8072253a555ae289c686aa61fcc8ba64
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/e52b745126bbb6bdddc90b91b44413ae.png" group-title="赛事回放",12-11 01:45 欧联杯 阿尔克马尔 vs 格拉茨风暴 (1-0) - 超清中文1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ef4258495001834831838893039/playlist_eof.m3u8?t=6b1b4dd2&us=eecb74f4a4&sign=ee402a0481b21d159449427b1ed715f0
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/e52b745126bbb6bdddc90b91b44413ae.png" group-title="赛事回放",12-11 01:45 欧联杯 阿尔克马尔 vs 格拉茨风暴 (1-0) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/11ed98885001834831859725527/playlist_eof.m3u8?t=6b1b4dd2&us=eecb74f4a4&sign=a44cadd04835adf3ce7e0727e167150b
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/314b79b01ab66f6cc42c405b64791498.png" group-title="赛事回放",12-11 01:45 欧联杯 安德莱赫特 vs 霍芬海姆 (1-4) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1cbe04bb5001834831720409366/playlist_eof.m3u8?t=6b1b4dd2&us=eecb74f4a4&sign=1e0a214828e9f74ec08d3cfcc2f908e7
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/314b79b01ab66f6cc42c405b64791498.png" group-title="赛事回放",12-11 01:45 欧联杯 安德莱赫特 vs 霍芬海姆 (1-4) - 超清中文1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/312e455b5001834831870550084/playlist_eof.m3u8?t=6b1b4dd2&us=eecb74f4a4&sign=78ee6726fbf5fd0a68fac70e60b43f35
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/314b79b01ab66f6cc42c405b64791498.png" group-title="赛事回放",12-11 01:45 欧联杯 安德莱赫特 vs 霍芬海姆 (1-4) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/72255cab5001834831871002201/playlist_eof.m3u8?t=6b1b4dd2&us=eecb74f4a4&sign=402a23dfb0c79d650aa93ed59d76ddf1
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/ecb7f0a3b58c3e6c3e6f42b8be226e20.png" group-title="赛事回放",12-11 01:30 沙特超 迪里耶 vs 费哈 (1-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2bbf3c885001834831822488891/playlist_eof.m3u8?t=6b1b4e59&us=040503477c&sign=091d8a9adeab17b3aeb68cf77d597ff3
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/7728f78df174583d83c160363820e863.png" group-title="奥乙",奥乙 禾斯贝治 vs BW林茨 - 直播37
+https://hello.ooo0ooo.top/live/4568135.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/7728f78df174583d83c160363820e863.png" group-title="奥乙",奥乙 禾斯贝治 vs BW林茨 - 原声43
+https://pul-tenm.gkykp.com/live/sd-1-4568135.m3u8?txSecret=598233ba0d6a5852abbc2b928ee7ca89&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/12c180baf632b3936c187f6ceee5f2b0.png" group-title="奥甲",奥甲 奥地利卢斯特瑙 vs 哈特堡格 - 直播14
+https://hello.ooo0ooo.top/live/4567119.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/12c180baf632b3936c187f6ceee5f2b0.png" group-title="奥甲",奥甲 奥地利卢斯特瑙 vs 哈特堡格 - 原声5
+https://pul-tenm.gkykp.com/live/sd-1-4567119.m3u8?txSecret=dc216e45273086417bd792bbaf3b9493&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/f37d116acc7e493fbe5145834a7d1b07.png" group-title="德甲",德甲 汉堡 vs 沙尔克04 - 直播33
+https://hello.ooo0ooo.top/live/4566257.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/f37d116acc7e493fbe5145834a7d1b07.png" group-title="德甲",德甲 汉堡 vs 沙尔克04 - 原声39
+https://pul-tenm.gkykp.com/live/hd-en-1-4566257.m3u8?txSecret=b0253ad9df604d58db8188d25aa4f67a&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/facf1e6e177848b3ac6a9405f2493c33.png" group-title="意甲",意甲 乌迪内斯 vs 弗罗西诺内 - 直播38
+https://hello.ooo0ooo.top/live/4549176.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/facf1e6e177848b3ac6a9405f2493c33.png" group-title="意甲",意甲 乌迪内斯 vs 弗罗西诺内 - 原声47
+https://pul-tenm.gkykp.com/live/hd-en-1-4549176.m3u8?txSecret=054d2c13a5674384a7ad40f992bef522&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/f23b657e16d68b2a595c9c78fcd078c8.png" group-title="摩洛超",摩洛超 外傣特马拉 vs 拉巴特联盟 - 直播42
+https://hello.ooo0ooo.top/live/4632906.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/f23b657e16d68b2a595c9c78fcd078c8.png" group-title="摩洛超",摩洛超 外傣特马拉 vs 拉巴特联盟 - 原声11
+https://pul-tenm.gkykp.com/live/sd-1-4632906.m3u8?txSecret=f905f9fa3de174a2e070356a44a93b18&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/54019fa403eae4a98efc46cab4badde8.png" group-title="欧篮联",欧篮联 博洛尼亚 vs 特拉维夫马卡比 - 直播52
+https://hello.ooo0ooo.top/live/3926523.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/54019fa403eae4a98efc46cab4badde8.png" group-title="欧篮联",欧篮联 博洛尼亚 vs 特拉维夫马卡比 - 原声44
+https://pul-tenm.gkykp.com/live/sd-2-3926523.m3u8?txSecret=910ebdad4f888252b523f84715806ebd&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/bc5e8449c4324653a2f31832866aef5c.png" group-title="欧篮联",欧篮联 帕纳辛纳科斯 vs 奥林匹亚科斯 - 直播48
+https://hello.ooo0ooo.top/live/3926824.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/bc5e8449c4324653a2f31832866aef5c.png" group-title="欧篮联",欧篮联 帕纳辛纳科斯 vs 奥林匹亚科斯 - 原声38
+https://pul-tenm.gkykp.com/live/sd-2-3926824.m3u8?txSecret=ea49ac2d25583fe0fd2a946e08a4ca49&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/a7fa7e5d59e7754105e602d0065c0b4d.png" group-title="欧篮联",欧篮联 贝尔格莱德游击 vs 巴塞罗那 - 直播53
+https://hello.ooo0ooo.top/live/3926756.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/a7fa7e5d59e7754105e602d0065c0b4d.png" group-title="欧篮联",欧篮联 贝尔格莱德游击 vs 巴塞罗那 - 原声50
+https://pul-tenm.gkykp.com/live/sd-2-3926756.m3u8?txSecret=c0c22380ab3c3b574d9febcb6211c263&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/cfba4d239f7af4effb10559bde751de2.png" group-title="比乙",比乙 维尔通 vs RFC列日 - 直播56
+https://hello.ooo0ooo.top/live/4561178.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/cfba4d239f7af4effb10559bde751de2.png" group-title="比乙",比乙 维尔通 vs RFC列日 - 原声35
+https://pul-tenm.gkykp.com/live/sd-1-4561178.m3u8?txSecret=5200e3d6015db83807d96cdd1eafe760&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png" group-title="比甲",比甲 亨克 vs 旧海弗莱鲁汶 - 直播40
+https://hello.ooo0ooo.top/live/4558958.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png" group-title="比甲",比甲 亨克 vs 旧海弗莱鲁汶 - 原声49
+https://pul-tenm.gkykp.com/live/sd-1-4558958.m3u8?txSecret=6db20118c23d7b70fe87d63857ef8ba9&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/3e8ecd181a512ff663ff60ec85c8bed1.png" group-title="法乙",法乙 南特 vs 昂纳西 - 直播29
+https://hello.ooo0ooo.top/live/4553266.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/3e8ecd181a512ff663ff60ec85c8bed1.png" group-title="法乙",法乙 南特 vs 昂纳西 - 原声30
+https://pul-tenm.gkykp.com/live/sd-1-4553266.m3u8?txSecret=fcf60db36b7201cda551289739f029a6&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/bc6a3878c6c35a50764da297004493e1.png" group-title="法乙",法乙 南锡 vs 克莱蒙 - 直播28
+https://hello.ooo0ooo.top/live/4553265.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/bc6a3878c6c35a50764da297004493e1.png" group-title="法乙",法乙 南锡 vs 克莱蒙 - 原声29
+https://pul-tenm.gkykp.com/live/sd-1-4553265.m3u8?txSecret=00aad5affc6ba2099afd87fbd38d3283&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/2c61be832465c05fe591b927e063c83f.png" group-title="法乙",法乙 布洛涅 vs 罗德兹 - 直播25
+https://hello.ooo0ooo.top/live/4553261.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/2c61be832465c05fe591b927e063c83f.png" group-title="法乙",法乙 布洛涅 vs 罗德兹 - 原声26
+https://pul-tenm.gkykp.com/live/sd-1-4553261.m3u8?txSecret=b0d88d975e8fd1add2775f3a58945e7d&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/f4a20fb2ff268799ad07c8593295231c.png" group-title="法乙",法乙 拉瓦勒 vs 敦刻尔克 - 直播27
+https://hello.ooo0ooo.top/live/4553263.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/f4a20fb2ff268799ad07c8593295231c.png" group-title="法乙",法乙 拉瓦勒 vs 敦刻尔克 - 原声28
+https://pul-tenm.gkykp.com/live/sd-1-4553263.m3u8?txSecret=c11233a681a1c0e9f6e096bbef29fb0b&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/75077c06dbb1232255b1c6c66e34e64f.png" group-title="法乙",法乙 甘冈 vs 第戎 - 直播26
+https://hello.ooo0ooo.top/live/4553262.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/75077c06dbb1232255b1c6c66e34e64f.png" group-title="法乙",法乙 甘冈 vs 第戎 - 原声27
+https://pul-tenm.gkykp.com/live/sd-1-4553262.m3u8?txSecret=5db2870fec19bbde0ed0f966ca0e28b3&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/233e10e0db704cb893078bb280ec0c61.png" group-title="法甲",法甲 欧塞尔 vs 图卢兹 - 直播39
+https://hello.ooo0ooo.top/live/4550960.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/233e10e0db704cb893078bb280ec0c61.png" group-title="法甲",法甲 欧塞尔 vs 图卢兹 - 原声48
+https://pul-tenm.gkykp.com/live/hd-en-1-4550960.m3u8?txSecret=2330aecc731e58025d68da00ce2b022a&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/b7dc2f17f8c30e259037a7987ec71d09.png" group-title="法篮甲",法篮甲 罗阿讷 vs 奥尔泰兹 - 直播46
+https://hello.ooo0ooo.top/live/3941669.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/b7dc2f17f8c30e259037a7987ec71d09.png" group-title="法篮甲",法篮甲 罗阿讷 vs 奥尔泰兹 - 原声33
+https://pul-tenm.gkykp.com/live/sd-2-3941669.m3u8?txSecret=8e32e4b5d62923f6a1be99c940221e7f&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/ca6076e611bfccd9939f3a2121ad0e48.png" group-title="波兰甲",波兰甲 华沙莱吉亚 vs 什切青波贡 - 直播36
+https://hello.ooo0ooo.top/live/4559402.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/ca6076e611bfccd9939f3a2121ad0e48.png" group-title="波兰甲",波兰甲 华沙莱吉亚 vs 什切青波贡 - 原声42
+https://pul-tenm.gkykp.com/live/sd-1-4559402.m3u8?txSecret=3de3e8d89fb7dd392fd9b5509f57ca62&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/526f5f4d07a143e892b2f971d647a369.png" group-title="波篮甲",波篮甲 托伦 vs 恩尼加斯扎尼 - 直播49
+https://hello.ooo0ooo.top/live/3928297.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/2e88ba3cd85f6af489c7cc4c0bc4471b.png" group-title="瑞士挑",瑞士挑 乌契 vs 阿劳 - 直播32
+https://hello.ooo0ooo.top/live/4556845.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/2e88ba3cd85f6af489c7cc4c0bc4471b.png" group-title="瑞士挑",瑞士挑 乌契 vs 阿劳 - 原声36
+https://pul-tenm.gkykp.com/live/sd-1-4556845.m3u8?txSecret=338b5f2a62e16f5c2214141e962bd882&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/5cb1256c4b694745b548fe32ced338c4.png" group-title="瑞士挑",瑞士挑 卡洛治 vs 尼奈斯 - 直播31
+https://hello.ooo0ooo.top/live/4556844.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/5cb1256c4b694745b548fe32ced338c4.png" group-title="瑞士挑",瑞士挑 卡洛治 vs 尼奈斯 - 原声8
+https://pul-tenm.gkykp.com/live/sd-1-4556844.m3u8?txSecret=cdb533b5fa6439941758138651e464f5&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/1001923a3be2a39685092ba1d25fff4c.png" group-title="苏冠",苏冠 阿布罗斯 vs 帕尔蒂克 - 直播34
+https://hello.ooo0ooo.top/live/4557839.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/1001923a3be2a39685092ba1d25fff4c.png" group-title="苏冠",苏冠 阿布罗斯 vs 帕尔蒂克 - 原声40
+https://pul-tenm.gkykp.com/live/sd-1-4557839.m3u8?txSecret=6172d0427ca65d0b7929b792dbe2d7f0&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png" group-title="英冠",英冠 博尔顿 vs 雷克瑟姆 - 直播1
+https://hello.ooo0ooo.top/live/4563753.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png" group-title="英冠",英冠 博尔顿 vs 雷克瑟姆 - 原声9
+https://pul-tenm.gkykp.com/live/sd-1-4563753.m3u8?txSecret=022a281eefe2cc5d2cae33f985f8323e&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/6550678bf94ca14194fe646fa9a18ee0.png" group-title="英女足",英女足 埃弗顿女足 vs 阿森纳女足 - 直播30
+https://hello.ooo0ooo.top/live/4603750.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/6550678bf94ca14194fe646fa9a18ee0.png" group-title="英女足",英女足 埃弗顿女足 vs 阿森纳女足 - 原声31
+https://pul-tenm.gkykp.com/live/sd-1-4603750.m3u8?txSecret=dbb9d47baae0d0e7fb04efd9b5854cfd&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/d10be5a20040a05a05fc02c0cbdaa1ac.png" group-title="英女足",英女足 热刺女足 vs 查尔顿竞技女足 - 直播5
+https://hello.ooo0ooo.top/live/4603755.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/d10be5a20040a05a05fc02c0cbdaa1ac.png" group-title="英女足",英女足 热刺女足 vs 查尔顿竞技女足 - 原声6
+https://pul-tenm.gkykp.com/live/sd-1-4603755.m3u8?txSecret=9839552836a95b823241c040205da7bd&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/426ae9b7e9b6d74a6bcb63432bb54011.png" group-title="英篮超",英篮超 纽卡斯尔 vs 利物浦 - 直播51
+https://hello.ooo0ooo.top/live/3935702.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/426ae9b7e9b6d74a6bcb63432bb54011.png" group-title="英篮超",英篮超 纽卡斯尔 vs 利物浦 - 原声45
+https://pul-tenm.gkykp.com/live/sd-2-3935702.m3u8?txSecret=9719aee0bff08beb36209bc8a53b6e2b&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/d85122c64f243cf46d18999232cb451d.png" group-title="英篮超",英篮超 萨里89人 vs 莱切斯特 - 直播50
+https://hello.ooo0ooo.top/live/3935732.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/d85122c64f243cf46d18999232cb451d.png" group-title="英篮超",英篮超 萨里89人 vs 莱切斯特 - 原声46
+https://pul-tenm.gkykp.com/live/sd-2-3935732.m3u8?txSecret=f4fd8372dc53431b14580dc2ad61dba4&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/d019943fa39f97f70cf49601cccbfa4b.png" group-title="西乙",西乙 阿尔梅里亚 vs 阿尔瓦塞特 - 直播35
+https://hello.ooo0ooo.top/live/4567401.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/d019943fa39f97f70cf49601cccbfa4b.png" group-title="西乙",西乙 阿尔梅里亚 vs 阿尔瓦塞特 - 原声41
+https://pul-tenm.gkykp.com/live/sd-1-4567401.m3u8?txSecret=75870f07241f346fb4dd8e711b85123c&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/8ac0fa63d0d04be984b6f7ca57d854e1.png" group-title="西甲",西甲 埃尔切 vs 塞维利亚 - 直播41
+https://hello.ooo0ooo.top/live/4565666.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/8ac0fa63d0d04be984b6f7ca57d854e1.png" group-title="西甲",西甲 埃尔切 vs 塞维利亚 - 原声10
+https://pul-tenm.gkykp.com/live/hd-en-1-4565666.m3u8?txSecret=152b50e7a93f0fd0da9037f42aa8d761&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/7ac49595c53a84d1b9173381d113ded6.png" group-title="西篮甲",西篮甲 吉罗纳 vs 圣帕罗布哥斯 - 直播47
+https://hello.ooo0ooo.top/live/3932987.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/7ac49595c53a84d1b9173381d113ded6.png" group-title="西篮甲",西篮甲 吉罗纳 vs 圣帕罗布哥斯 - 原声32
+https://pul-tenm.gkykp.com/live/sd-2-3932987.m3u8?txSecret=a3c9285fcffd9904def7f64f281af387&txTime=6B1DAB09
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8e325d5493c70bd95674cdb233d0ae37.png" group-title="西篮甲",西篮甲 特内里费 vs 曼雷萨 - 直播54
+https://hello.ooo0ooo.top/live/3933017.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/0636fa6adc628b663bad30b92e1aa319.png" group-title="赛事回放",12-12 01:30 奥乙 第一维也纳 vs 维也纳快速青年队 (2-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/97acbac35001834831949601943/playlist_eof.m3u8?t=6b1c9f8b&us=efca4e4e8e&sign=01da0aef235f75e68ff55e6becd567ce
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/67ee4fb3a5f27fc67e64eb0e3854ca46.png" group-title="赛事回放",12-12 01:30 奥乙 阿姆斯特顿 vs 卡芬堡 (0-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ff9803c15001834831842287741/playlist_eof.m3u8?t=6b1c9ebc&us=1c3c209e05&sign=a54e3092153b571e1795fc9a54fe9c32
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/17f25472211b78b396faf8c420e7ea8c.png" group-title="赛事回放",12-12 01:30 奥乙 阿德米拉 vs FAC维也纳 (1-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a0f7615d5001834831987032424/playlist_eof.m3u8?t=6b1ca00c&us=1e1d765f02&sign=f97f0b6c249337077ff6231e00272641
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="赛事回放",12-12 01:30 沙特超 吉达联合 vs 吉达国民 (1-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/875993e05001834831966562530/playlist_eof.m3u8?t=6b1c9f8b&us=efca4e4e8e&sign=5dc8b3e905e44539c63e37510e71d20d
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/8739d9ef9a67d757cc8ef67d12c58f62.png" group-title="赛事回放",12-12 01:30 德乙 比勒菲尔德 vs 凯泽斯劳滕 (2-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1c767a5b5001834831951650272/playlist_eof.m3u8?t=6b1c9f63&us=7b385f6034&sign=17894a4a0f3cd29639adefef85aca415
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/e4dba0e2b72f3f545ece098b91b811a1.png" group-title="赛事回放",12-12 01:30 德乙 马格德堡 vs 纽伦堡 (1-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/96c764f05001834831997468294/playlist_eof.m3u8?t=6b1c9f8c&us=cd40dc4550&sign=1bdb8459341f0d005a4e01616fea8532
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/fe2e0149c2ee47aee1338f2b152e2962.png" group-title="赛事回放",12-12 01:00 波兰甲 普沃茨克 vs 琴斯托霍瓦 (1-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/bb91f2135001834831994973983/playlist_eof.m3u8?t=6b1c9f25&us=ff563a7eb8&sign=0d7de1b7ded961b17244d792d8814c8f
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/5f8b2ea5af09dc3f9de834892bb20ce9.png" group-title="赛事回放",12-12 01:00 土甲 安塔利亚 vs 文尼沙FK (2-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/7ed526175001834831901604922/playlist_eof.m3u8?t=6b1c9f8c&us=cd40dc4550&sign=1902cff1617fae58480f4af4856ea799
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/0f2a369af39d8b5f8de389cca2a217ad.png" group-title="赛事回放",12-12 01:00 土超 乔鲁姆 vs 阿梅德体育 (0-4) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/cf0831c45001834831984934441/playlist_eof.m3u8?t=6b1c9f0b&us=30a9d3cac7&sign=657f67d3438a82da4904a037b838053f
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/a7dc98e72319ae976048ee02c18523fb.png" group-title="赛事回放",12-12 00:00 约超联 安曼团结 vs 艾沙尔特 (0-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/91ce36635001834831837170388/playlist_eof.m3u8?t=6b1c9f9e&us=eec0364ad4&sign=ad67b72b4e7f0621a1281ecb64581702
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ff7eb693fa86fd7083b96d45271f2d6e.png" group-title="赛事回放",12-12 00:00 土篮超 卡伊罗瓦市 vs 国家体育 (88-81) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1206a78c5001834831978737508/playlist_eof.m3u8?t=6b1ca004&us=adad3e2d9e&sign=89853f20762013df5bf79740ced909a2
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/b7ceee3b48fa0f0bcf1a705348539cbb.png" group-title="赛事回放",12-12 00:00 欧篮联 迪拜 vs 贝西克塔斯 (103-82) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/faa870345001834831961042710/playlist_eof.m3u8?t=6b1c9f8e&us=417009cb2a&sign=4be43e989aaf3e1003c490c5fd04da79
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV1%E7%BB%BC%E5%90%88.png" group-title="🇨🇳央卫视频道❶",CCTV1综合
 http://8.137.121.66:20241/608807420
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV2%E8%B4%A2%E7%BB%8F.png" group-title="🇨🇳央卫视频道❶",CCTV2财经

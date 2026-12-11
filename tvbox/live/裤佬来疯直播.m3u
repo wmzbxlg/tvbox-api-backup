@@ -1,15 +1,23 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="👖裤佬来疯直播",👖裤佬来疯直播
 #EXTM3U
+#EXTINF:-1 tvg-id="9418879" tvg-name="锦溪阁" tvg-logo="https://yimage.laifeng.com/image/BE7E868072BC43E397D2F9887633D295?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="新人",锦溪阁
+https://laifeng.445569.xyz/live/9418879
 #EXTINF:-1 tvg-id="9418800" tvg-name="暴走sss" tvg-logo="https://yimage.laifeng.com/image/DB967F62B88D4DDDA695C230C79B9FE8?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="音乐",暴走sss
 https://laifeng.445569.xyz/live/9418800
 #EXTINF:-1 tvg-id="9417822" tvg-name="池鱼呀" tvg-logo="https://yimage.laifeng.com/image/77E1D83D7F3D4BB6A3616077649BD8FA?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",池鱼呀
 https://laifeng.445569.xyz/live/9417822
+#EXTINF:-1 tvg-id="8025768" tvg-name="超悦贺韩哥77级" tvg-logo="https://yimage.laifeng.com/image/FD93188ED995409D8B11FF85EDE2AD7F?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",超悦贺韩哥77级 - 刷礼物叫宝贝
+https://laifeng.445569.xyz/live/8025768
 #EXTINF:-1 tvg-id="8164713" tvg-name="暖☆暖" tvg-logo="https://yimage.laifeng.com/image/E62F4CA6DE284B0AAC0656DBE5629C20?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",暖☆暖
 https://laifeng.445569.xyz/live/8164713
 #EXTINF:-1 tvg-id="8161394" tvg-name="熙儿从心开始" tvg-logo="https://image.laifeng.com/0A0200006579CCDBFE567EFB1BE4FC16?x-oss-process=null/format,png" group-title="颜值",熙儿从心开始
 https://laifeng.445569.xyz/live/8161394
 #EXTINF:-1 tvg-id="9414436" tvg-name="ᵀᴼᴾ知恩" tvg-logo="https://yimage.laifeng.com/image/10BDF7F5D9424AB4A19B54ACECF34FC7?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",ᵀᴼᴾ知恩
 https://laifeng.445569.xyz/live/9414436
-#EXTINF:-1 tvg-id="9415407" tvg-name="C贺百万周年" tvg-logo="https://yimage.laifeng.com/image/D549316BC39243CE9C424E5144D645EE?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",C贺百万周年
-https://laifeng.445569.xyz/live/9415407
+#EXTINF:-1 tvg-id="8148077" tvg-name="黑砸贺韩哥77级" tvg-logo="https://yimage.laifeng.com/image/45608D1116714CBCB70E59823E651B8B?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="脱口秀",黑砸贺韩哥77级 - 设备出问题
+https://laifeng.445569.xyz/live/8148077
+#EXTINF:-1 tvg-id="42028" tvg-name="瑶妹贺韩哥77" tvg-logo="https://yimage.laifeng.com/image/153826636AFF4F0997B9E22AD26E1737?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="脱口秀",瑶妹贺韩哥77
+https://laifeng.445569.xyz/live/42028
+#EXTINF:-1 tvg-id="8145868" tvg-name="97贺韩哥77" tvg-logo="https://image.laifeng.com/image/CA029B0A737145A58CC9223E1EBE4BC6?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="脱口秀",97贺韩哥77
+https://laifeng.445569.xyz/live/8145868

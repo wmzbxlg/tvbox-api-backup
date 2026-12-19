@@ -45,7 +45,8 @@
 
   "apiDomains": [
     { "tag": "备份线路1", "base": "https://914543154.de5.net/tvbox/" },
-    { "tag": "备份线路2", "base": "https://61a785ac.tvbox-api-backup-6xe.pages.dev/tvbox/" }
+    { "tag": "备份线路2", "base": "https://61a785ac.tvbox-api-backup-6xe.pages.dev/tvbox/" },
+    { "tag": "备份线路3", "base": "https://wmzbxlg.github.io/tvbox-api-backup/tvbox/" }
   ],
 
   "liveDomains": [

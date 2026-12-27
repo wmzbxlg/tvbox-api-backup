@@ -409,6 +409,12 @@
       "source": "星微Vip"
     },
     {
+      "name": "Kimentanm4线",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "ua": "",
+      "source": "潇洒"
+    },
+    {
       "name": "范明明",
       "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
       "ua": "",
@@ -475,12 +481,6 @@
       "source": "老张"
     },
     {
-      "name": "live1线",
-      "url": "http://xhztv.top/xhz/live.txt",
-      "ua": "okhttp/3.15",
-      "source": "聚玩"
-    },
-    {
       "name": "👖裤佬IPTV直播",
       "url": "https://iptv.445569.xyz/live.m3u",
       "ua": "",
@@ -493,7 +493,7 @@
       "source": "裤佬线路"
     },
     {
-      "name": "Kimentanm4线",
+      "name": "Kimentanm5线",
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
       "source": "饭太硬"
